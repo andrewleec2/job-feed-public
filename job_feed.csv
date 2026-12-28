@@ -1,610 +1,2553 @@
 id,site,job_url,job_url_direct,title,company,location,date_posted,job_type,salary_source,interval,min_amount,max_amount,currency,is_remote,job_level,job_function,listing_type,emails,description,company_industry,company_url,company_logo,company_url_direct,company_addresses,company_num_employees,company_revenue,company_description,skills,experience_range,company_rating,company_reviews_count,vacancy_count,work_from_home_type,search_term,fetched_at
-in-32b00faff37394a4,indeed,https://sg.indeed.com/viewjob?jk=32b00faff37394a4,,"Red Team Engineer, AI Agent Security",abfinance,Singapore,2026-12-26,fulltime,direct_data,monthly,8000.0,14000.0,SGD,False,,,,,"**About the role**  
-We are hiring a Red Team Engineer focused on AI Agent security, based in Singapore. You will run offensive security exercises against AI Agent systems and the infrastructure around them, and turn findings into fixes with engineering teams.
+in-3d7abd24a9404a9b,indeed,https://malaysia.indeed.com/viewjob?jk=3d7abd24a9404a9b,,Business Development Manager - Cybersecurity,Skill Quotient Technologies Inc,"Kuala Lumpur, M14, Malaysia",2026-12-28,"fulltime, contract",direct_data,monthly,8000.0,12000.0,MYR,False,,,,,"**Job Summary**
 
-**What you will do**  
-Plan and execute red team operations against LLM applications and AI Agents, including prompt injection, tool misuse, data exfiltration and sandbox escape.  
-Test web, API, cloud and identity attack surfaces that Agents depend on.  
-Build and maintain offensive tooling in Python or Go.  
-Write clear reports with reproduction steps, impact and remediation advice, in English.  
-Work with product and engineering teams to validate fixes and retest.
+We are seeking an experienced and results-driven Business Development Manager (Cybersecurity) to drive business growth and expand our cybersecurity services portfolio in Malaysia. The ideal candidate should have a strong background in cybersecurity solutions and services sales, an established network of enterprise clients, and a proven track record of acquiring new customers, managing strategic accounts, and achieving revenue targets. The role requires strong knowledge of the Malaysian cybersecurity market, excellent relationship-building skills, and the ability to identify customer security challenges and position appropriate cybersecurity solutions.**Key Responsibilities**
 
-**What we are looking for**  
-3 or more years of hands-on red team or penetration testing experience.  
-Strong web, API and cloud security testing skills, with identity and access attack paths.  
-Scripting and tooling ability in Python or Go.  
-Interest or experience in AI and LLM security. Agent security research, CTF or bug bounty background is a plus.  
-Based in Singapore, working language English.
+* Business Development & Sales
+* Identify, develop, and close new business opportunities for cybersecurity solutions and services across Malaysia.
+* Drive new customer acquisition through prospecting, networking, referrals, and strategic partnerships.
+* Develop and execute sales strategies to achieve revenue targets and expand market presence.
+* Manage the complete sales lifecycle, including lead generation, client meetings, solution presentations, proposals, negotiations, and deal closure.
+* Build and maintain a strong sales pipeline and consistently achieve assigned sales KPIs.
+* Cybersecurity Solutions & Services Sales
+* Promote and sell cybersecurity solutions and services, including:
+* Security Operations Center (SOC) and Managed Security Services (MSS).
+* Managed Detection and Response (MDR).
+* Vulnerability Assessment and Penetration Testing (VAPT).
+* Endpoint Detection and Response (EDR/XDR).
+* Security Information and Event Management (SIEM).
+* Cloud Security and Network Security.
+* Identity and Access Management (IAM).
+* Incident Response and Digital Forensics.
+* Governance, Risk and Compliance (GRC) services.
+* Cybersecurity Consulting and Security Assessments.
+* Understand customer cybersecurity requirements and recommend appropriate solutions in collaboration with technical and presales teams.
+* Prepare commercial proposals, quotations, RFP/RFQ responses, and solution presentations.
+* Client Relationship & Account Management
+* Develop and maintain strong relationships with CIOs, CISOs, IT Directors, IT Security Managers, and other key decision-makers.
+* Build a strong network across enterprise customers, SMEs, government-linked companies, and technology organizations in Malaysia.
+* Identify opportunities for upselling, cross-selling, and long-term managed security service contracts.
+* Maintain customer relationships to ensure satisfaction, retention, and repeat business.
+* Market Development & Strategic Partnerships
+* Identify emerging cybersecurity market opportunities and customer requirements in Malaysia.
+* Develop relationships with cybersecurity vendors, technology partners, and system integrators.
+* Monitor competitor activities, market trends, and evolving cybersecurity technologies.
+* Participate in cybersecurity conferences, industry events, and networking activities to generate business opportunities.
+* Collaborate with internal technical, presales, and delivery teams to ensure successful solution implementation and customer satisfaction.
+* Sales Reporting & Performance Management
+* Maintain accurate sales pipeline information, customer interactions, and forecasts using CRM tools.
+* Prepare regular sales performance reports and business development updates.
+* Achieve monthly, quarterly, and annual sales targets.
+* Track sales opportunities, conversion rates, revenue generation, and customer acquisition performance.
 
-**Nice to have**  
-Web3 or crypto security experience.  
-Public research, talks or open source offensive tooling.
+**Required Qualifications & Experience**
 
-Pay: $8,000.00 - $14,000.00 per month
+* Bachelor's degree in Business Administration, Information Technology, Computer Science, Cybersecurity, or a related field.
+* Minimum 3 years of proven experience in cybersecurity sales or business development in Malaysia.
+* Demonstrated experience selling cybersecurity solutions, managed security services, or IT security consulting services.
+* Strong understanding of cybersecurity technologies, solutions, and industry requirements.
+* Established customer network within the Malaysian enterprise and corporate market.
+* Proven track record of achieving sales targets and closing cybersecurity deals.
+* Experience managing enterprise accounts and engaging senior-level decision-makers.
+* Strong experience in preparing proposals, responding to RFPs, and conducting commercial negotiations.
+* Excellent communication, presentation, relationship management, and negotiation skills.
+* Ability to work independently, generate new leads, and manage multiple sales opportunities.
+* Familiarity with CRM platforms and Microsoft Office applications.
 
-Benefits:
+**Preferred Qualifications**
 
-* Flexible schedule
+* Experience working with cybersecurity service providers, MSSPs, system integrators, or cybersecurity consulting companies.
+* Existing relationships with CISOs, CIOs, IT Heads, and security decision-makers in Malaysia.
+* Experience selling recurring cybersecurity services such as SOC, MDR, managed security, and security monitoring.
+* Familiarity with cybersecurity frameworks and regulatory requirements such as ISO 27001, NIST, PDPA, and relevant Malaysian cybersecurity regulations.
+* Exposure to cybersecurity vendors and technologies such as Microsoft Security, Palo Alto Networks, Fortinet, CrowdStrike, Check Point, Splunk, or similar solutions.
+* Cybersecurity or sales-related certifications would be an added advantage.
+* Experience selling cybersecurity solutions to BFSI, telecommunications, healthcare, manufacturing, energy, or government-linked organizations.
 
-Work Location: Hybrid remote in Singapore",,https://sg.indeed.com/cmp/Abfinance,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/9e7c5206020627fa0605a21dfa1d8a15,,"New York City, USA",11 to 50,,"Save, Spend and Trade — where digital meets traditional, all in one platform.",,,,,,,cloud operations,2026-12-27 03:08
-in-8ffd2c2abeba78df,indeed,https://sg.indeed.com/viewjob?jk=8ffd2c2abeba78df,https://www.panpacific.com/content/pphg-revamp/en/careers/careers-list/pan-pacific-orchard-jobs/ppsor-service-team-leader.html,Service Team Leader (Stewarding),Pan Pacific Hotels Group,Singapore,2026-12-26,fulltime,,,,,,False,,,,careers.ppsor@panpacific.com,"Singapore
-
-Pan Pacific Orchard, Singapore
-
-Culinary
-
-### **Job Grade**
-
-Full Time
-
-At Pan Pacific Orchard, Singapore, we are creating more than a hotel. We are shaping an Urban Oasis where nature, design and people come together to create meaningful experiences.
-
-Recognised as one of the World’s Most Beautiful Hotels by Prix Versailles, our award-winning destination along Orchard Road was designed by acclaimed architects WOHA to redefine modern hospitality through biophilic design, emotional connection and purposeful luxury.
-
-Every corner of the hotel has been thoughtfully crafted to inspire. From the lush Forest Terrace and Mediterranean flavours at Mosella, to the elevated wine experiences at Park90 and the iconic Claymore Ballroom amongst the clouds, the hotel is brought to life by passionate individuals who genuinely care.
-
-We are looking for talents who believe hospitality is more than service. It is about creating calm within the city, building sincere human connections and crafting experiences guests will remember long after they leave
-
-### **The Role**
-
-**Be part of an amazing team at PAN PACIFIC ORCHARD, SINGAPORE to redefine the city's landscape and grow your hospitality career with us!**
-
-The Service Team Leader (Stewarding) is responsible for supervising the Stewards and assists the Chief Steward in ensuring the smooth and efficient operation of the Stewarding Department.
-
-* Assist the manager in carrying out his function of efficiently administering and organizing the stewarding department.
-* Lead and supervise a shift that includes inspecting kitchen areas, washing areas, and garbage disposal area.
-* Ensure that there are enough supplies of chinaware, glassware, silverware and kitchen ware for daily usage.
-* Establish par stock and supervise inventory taking of all chinaware, glassware, silverware and kitchen utensils.
-* Investigate and report any breakages or theft.
-* Report any hazards in the kitchen areas.
-* Prepare the duty roster for all stewards.
-* Ensure a high standard of hygiene in the kitchen areas.
-* Liaise with pest specialist in solving pest problems in the Hotel.
-
-### **Talent Profile**
-
-We are looking for a self-motivated with excellent interpersonal and communication skills. You should have the ability to adapt to ever changing requirements and needs of customers. If you have at least three years of stewarding experience, write in to have a chat with us!
-
-  
-
-*We are also dedicated to providing equal employment opportunities, including individuals with disabilities.*
-
-### **How to Apply**
-
-Click on “APPLY NOW” to apply or email your detailed resume to careers.ppsor@panpacific.com
-
-Check us out on our LINKEDIN page at https://www.linkedin.com/company/pan-pacific-orchard
-
-*We regret that only shortlisted candidates will be notified.*",Restaurants Travel And Leisure,https://sg.indeed.com/cmp/Pan-Pacific-Hotels-Group,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/72474254fa444c95893216f5ca03b73c,https://www.panpacific.com/,"7500A Beach Road, #03-301, The Plaza, Singapore 199591","5,001 to 10,000",,,,,3.9,99.0,,,cloud operations,2026-12-27 03:08
-in-3ade27079874b1bb,indeed,https://sg.indeed.com/viewjob?jk=3ade27079874b1bb,https://www.mycareersfuture.gov.sg/job/afeee200f032523b2202a02175ad6182,Project Executive,Amico Technology International Pte. Ltd.,"Pasir Ris, S00, Singapore",2026-12-26,fulltime,direct_data,monthly,3300.0,4800.0,SGD,False,,,,justin@amicotech.com,"Company Overview
-  
-  
-AMICO TECHNOLOGY is a leading Singapore-based signage company specializing in design, fabrication, installation, and maintenance of exterior, interior, and architectural signage for diverse projects including mixed developments, hotels, offices, transportation, healthcare, and corporate rebranding.
-  
-  
-Job Summary
-  
-  
-Join AMICO TECHNOLOGY as an Project Executive to coordinate and monitor signage projects, liaise with clients and installers, ensure timely approvals, manage documentation, and support project progress from design to installation.
-  
-  
-Responsibilities
-  
-  
-Prepare, schedule, coordinate, and monitor assigned signage projects to ensure timely delivery and client satisfaction
-  
-  
-Coordinate on-site activities with installers and clients to facilitate smooth project execution
-  
-  
-Review designer drawings to verify completeness and compliance with contract requirements before submission
-  
-  
-Proactively follow up on project status and approvals to meet deadlines
-  
-  
-Attend site walks, technical meetings, and mock-up reviews with clients, providing accurate documentation and records
-  
-  
-Identify and manage variations in design or additional client requests, coordinating with Quantity Surveyor to submit variation cost proposals
-  
-  
-Record all client instructions and contract changes accurately to maintain proper documentation
-  
-  
-Assist Quantity Surveyor in preparing progress claims with signed delivery orders for completed site works
-  
-  
-Ensure timely submission of permits and safety documents by liaising with the safety coordinator for uninterrupted site operations
-  
-  
-Preferred competencies and qualifications
-  
-  
-NTC or Diploma in Architecture, Interior Design, Graphic Design, or related field, or equivalent work experience
-  
-  
-Proficiency in using email and MS Office software for communication and documentation
-  
-  
-Ability to manage multiple projects simultaneously with strong organizational skills
-  
-  
-Effective project management and supervision skills to oversee project progress and quality
-  
-  
-Availability to start work on short notice or immediately
-  
-  
-Possession of Class 2 or 3 driving license is an advantage (helps but not essential to perform core duties)
-  
-  
-Other Information
-  
-  
-Interested candidates may WhatsApp their resume to 90097956 or email to justin@amicotech.com
-  
-  
-WE DESIGN, FABRICATE, INSTALL & MAINTAIN SIGNS SYSTEMS!
-  
-  
-AMICO TECHNOLOGY is an Established & Leading signage company based in Singapore.
-  
-  
-Our wide diversification of works includes all types of exterior, Interior & architectural signage.
-  
-  
-We work with varies types of projects raning from integrated mix development projects, Hotels & Resorts, Commericial Grade A office, Transportation, Health car, and corporate logos identity rebranding.
-  
-  
-House under a production floor of 15,000sq ft, we are equipped with almost all the latest state of art technology machines for signage production in house.
-  
-  
-We welcome committed and creative talents to join our vast growing team!",,https://sg.indeed.com/cmp/Amico-Technology-International-Pte.-Ltd.,,http://www.amicotech.com,,,,,,,2.5,2.0,,,project manager,2026-12-27 03:08
-in-6749ae131a83e00e,indeed,https://malaysia.indeed.com/viewjob?jk=6749ae131a83e00e,,Electrician,Gloo Sdn Bhd,"Ipoh, M08, Malaysia",2026-12-26,contract,,,,,,False,,,,,"**Responsibilities:**
-
-* Perform installation, termination, testing, troubleshooting and maintenance of structured cabling and related network infrastructure at customer sites, ensuring all works are completed safely, accurately and according to project requirements.
-* Perform assembly, installation and repair of electrical wiring and networking cabling.
-* Assist in carrying out projects and site works as assigned by the Management / Superior.
-* Ensure project works are completed safely, on schedule and in accordance with client requirements.
-* Perform repair and maintenance works for related systems and equipment.
-* Carry out troubleshooting and fault diagnosis to identify and rectify system, equipment and connectivity issues.
-* Provide technical assistance for other related technical issues as assigned.
-* Provide support for other maintenance works as assigned.
-* Perform other duties as and when assigned by the Superior / Management.
-
-**Requirements:**
-
-* Candidate must possess Professional Certificate in PW2/PW3/ PW4 or equivalent
-* Relevant wiring and networking experience in the related field is required for this position
-* Organized, strong communication and excellent time management skills
-* Positive attitude and self-motivated
-* Possess a valid driving license
-* This position requires extensive travelling within Malaysia.
+Pay: RM8,000.00 - RM12,000.00 per month
 
 Benefits:
 
-* Free parking
+* Health insurance
+* Maternity leave
+* Opportunities for promotion
 * Professional development
 
 Application Question(s):
 
-* Are you willing to work overtime?
-* Are you willing to travel outstation (nationwide) to support for projects?
-
-Education:
-
-* Malaysian Special Skills Certificate (Preferred)
+* Can you join within 30 days ?
 
 Experience:
 
-* Electrical wiring: 1 year (Preferred)
+* Business Development Manager - Cybersecurity: 3 years (Required)
 
-License/Certification:
+Work Location: In person",,https://malaysia.indeed.com/cmp/Skill-Quotient-Technologies-Inc,,https://skillquotientgroup.com/,"Kuala Lumpur, Malaysia","1,001 to 5,000",,,,,4.3,3,,,cloud operations,2026-12-28 03:41
+in-f1c047122e93e2d6,indeed,https://malaysia.indeed.com/viewjob?jk=f1c047122e93e2d6,,Sr. Data Engineer,Crest Business Solutions Sdn Bhd,"Taman Desa, M14, Malaysia",2026-12-28,fulltime,direct_data,monthly,5500.0,6500.0,MYR,False,,,,,"Senior Data Engineer (SDE) Position Senior Data Engineer Experience (5) years of relevant hands-on experience Job Purpose The Senior Data Engineer will lead the technical implementation of enterprise data-enablement activities. The role is responsible for converting approved business and technical requirements .
 
-* driving license (Preferred)
+Key Responsibilities As the Senior Data Engineer, the resource shall perform the following responsibilities, including but not limited to: Technical Planning and Coordination • Review approved requirements, source-system information, data samples, interface details and available technical documentation. • Confirm technical dependencies, access requirements, delivery assumptions and implementation priorities with the project team. • Prepare the technical implementation approach, task breakdown and technical inputs required for delivery planning. • Coordinate assigned technical activities with source-system owners, platform teams, application teams and other project stakeholders. • Provide regular progress updates and highlight technical risks, issues, dependencies or changes that may affect delivery. Data Modelling and Data-Management Implementation • Lead data profiling and assessment of the agreed source datasets. • Develop logical and physical target data models, data structures and Entity Relationship Diagrams, where applicable. • Define source-to-target mappings, transformation requirements, validation rules and acceptance criteria. • Define and implement applicable data-quality rules, including completeness, validity, consistency, uniqueness and reconciliation checks. • Ensure the approved data structures and controls are implemented in accordance with the applicable platform standards. Data Integration and Migration • Lead the design and implementation of ingestion, migration and integration activities for the assigned data sources. • Review and guide the development of ETL or ELT pipelines, data-processing scripts, migration logic and serving interfaces. • Coordinate the loading of approved datasets into the designated enterprise data platform. • Perform data reconciliation and end-to-end technical validation between the source data and target structures. • Investigate and resolve data-integration, mapping, data-quality and loading issues within the agreed scope. Testing, Deployment and Handover • Prepare or review technical test scenarios, expected results and validation evidence. • Lead technical testing and support System Integration Testing and User Acceptance Testing activities. • Manage defect investigation, rectification, retesting and technical closure for assigned components. • Support production deployment, post-deployment verification and stabilisation activities. • Prepare or review technical design, mapping, validation, deployment and handover documentation.
 
-Willingness to travel:
+Provide knowledge transfer and technical guidance to the designated operations or support team. Education and Professional Background • Bachelor’s Degree in Computer Science, Software Engineering, Information Technology, Data Engineering or a related discipline. •
 
-* 75% (Preferred)
+Relevant professional certifications in cloud, data engineering or database technologies are an advantage.
 
-Work Location: In person",,https://malaysia.indeed.com/cmp/Gloo-Sdn-Bhd,,,,,,,,,5.0,1,,,infrastructure,2026-12-27 03:08
-in-649c7ab323b5210b,indeed,https://malaysia.indeed.com/viewjob?jk=649c7ab323b5210b,,Technical and Cabling Technician,Gloo Sdn Bhd,"Ipoh, M08, Malaysia",2026-12-26,contract,,,,,,False,,,,,"**Responsibilities**
+Required Technical Skills and Experience • Five (5) years of relevant hands-on experience in data engineering, data integration, ETL or ELT development, data migration or cloud data-platform implementation. • Strong SQL and relational database skills. • Strong knowledge of data modelling, source-to-target mapping, data warehousing and database design. • Hands-on experience designing, developing and supporting ETL or ELT pipelines. • Experience integrating data from files, databases, APIs or enterprise applications. • Experience with data profiling, reconciliation, validation and defect resolution. • Working knowledge of REST APIs, JSON, authentication and system-integration concepts. • Proficiency in Python, Scala, Java or another relevant data-engineering language. • Experience with Git, deployment processes, logging, monitoring and technical documentation. • Ability to work independently, lead technical activities and guide junior resources. Preferred Skills and Technical Exposure • Experience with Microsoft Azure, Azure SQL, Databricks, Microsoft Fabric or equivalent cloud data technologies. • Exposure to CI/CD, automated deployment, data governance, metadata management and enterprise security controls. • Experience supporting SIT, UAT, production rollout, stabilisation and technical handover for enterprise data solutions.
 
-* Attend assigned customer sites to perform maintenance support and issue verification.
-* Conduct basic troubleshooting and inspection of CCTV, NVR, network devices, access control systems, UPS, and related infrastructure.
-* Verify equipment status, connectivity, power supply, and physical conditions.
-* Prepare and submit site verification and diagnostic reports.
-* Coordinate with internal teams and customers for issue escalation and follow-up actions.
-* Maintain accurate service records and support project documentation.
-* Provide 24x7 standby/on-call support when required.
-* Ensure compliance with safety, quality, and customer service standards during site visits.
-* To perform assembling, installing and repairing electrical wiring and networking cabling
-* To assist in carrying our projects or any ad-hoc tasks as assigned by the management/superior
+Pay: RM5,500.00 - RM6,500.00 per month
 
-**Requirements**
+Work Location: In person",,https://malaysia.indeed.com/cmp/Crest-Business-Solutions-Sdn-Bhd,,,,,,,,,4.0,1,,,cloud operations,2026-12-28 03:41
+in-93cd1ef16208ac92,indeed,https://sg.indeed.com/viewjob?jk=93cd1ef16208ac92,,Business Development Manager - Cybersecurity,Skill Quotient Technologies Inc,Singapore,2026-12-28,fulltime,direct_data,monthly,9000.0,12000.0,SGD,False,,,,,"**Job Summary**We are seeking an experienced and results-driven Business Development Manager (Cybersecurity) to drive business growth and expand our cybersecurity services portfolio in Singapore. The ideal candidate should have a strong background in cybersecurity solutions and services sales, an established network of enterprise clients, and a proven track record of acquiring new customers, managing strategic accounts, and achieving revenue targets. The role requires strong knowledge of the Singaporean cybersecurity market, excellent relationship-building skills, and the ability to identify customer security challenges and position appropriate cybersecurity solutions.**Key Responsibilities**
 
-* Candidate must possess at least a Professional Certificate in PW2/PW3/ PW4/ Diploma or Degree in Information Technology, Computer Engineering, Electrical/Electronic Engineering, Telecommunications, or equivalent.
-* Minimum 1 year of experience in technical support, maintenance, or field service operations.
-* Relevant wiring and networking experience in the related field is required for this position
-* Basic knowledge of CCTV, surveillance systems, IP networking, switches, SD-WAN, access control, and security systems.
-* Able to perform onsite troubleshooting and work independently.
-* Possess own transport and able to travel outstation, nationwide within Malaysia.
-* Ability to work after office hours, weekends, and public holidays when required.
+* Business Development & Sales
+* Identify, develop, and close new business opportunities for cybersecurity solutions and services across Singapore.
+* Drive new customer acquisition through prospecting, networking, referrals, and strategic partnerships.
+* Develop and execute sales strategies to achieve revenue targets and expand market presence.
+* Manage the complete sales lifecycle, including lead generation, client meetings, solution presentations, proposals, negotiations, and deal closure.
+* Build and maintain a strong sales pipeline and consistently achieve assigned sales KPIs.
+* Cybersecurity Solutions & Services Sales
+* Promote and sell cybersecurity solutions and services, including:
+* Security Operations Center (SOC) and Managed Security Services (MSS).
+* Managed Detection and Response (MDR).
+* Vulnerability Assessment and Penetration Testing (VAPT).
+* Endpoint Detection and Response (EDR/XDR).
+* Security Information and Event Management (SIEM).
+* Cloud Security and Network Security.
+* Identity and Access Management (IAM).
+* Incident Response and Digital Forensics.
+* Governance, Risk and Compliance (GRC) services.
+* Cybersecurity Consulting and Security Assessments.
+* Understand customer cybersecurity requirements and recommend appropriate solutions in collaboration with technical and presales teams.
+* Prepare commercial proposals, quotations, RFP/RFQ responses, and solution presentations.
+* Client Relationship & Account Management
+* Develop and maintain strong relationships with CIOs, CISOs, IT Directors, IT Security Managers, and other key decision-makers.
+* Build a strong network across enterprise customers, SMEs, government-linked companies, and technology organizations in Singapore.
+* Identify opportunities for upselling, cross-selling, and long-term managed security service contracts.
+* Maintain customer relationships to ensure satisfaction, retention, and repeat business.
+* Market Development & Strategic Partnerships
+* Identify emerging cybersecurity market opportunities and customer requirements in Singapore.
+* Develop relationships with cybersecurity vendors, technology partners, and system integrators.
+* Monitor competitor activities, market trends, and evolving cybersecurity technologies.
+* Participate in cybersecurity conferences, industry events, and networking activities to generate business opportunities.
+* Collaborate with internal technical, presales, and delivery teams to ensure successful solution implementation and customer satisfaction.
+* Sales Reporting & Performance Management
+* Maintain accurate sales pipeline information, customer interactions, and forecasts using CRM tools.
+* Prepare regular sales performance reports and business development updates.
+* Achieve monthly, quarterly, and annual sales targets.
+* Track sales opportunities, conversion rates, revenue generation, and customer acquisition performance.
+
+**Required Qualifications & Experience**
+
+* Bachelor's degree in Business Administration, Information Technology, Computer Science, Cybersecurity, or a related field.
+* Minimum 3 years of proven experience in cybersecurity sales or business development in Singapore.
+* Demonstrated experience selling cybersecurity solutions, managed security services, or IT security consulting services.
+* Strong understanding of cybersecurity technologies, solutions, and industry requirements.
+* Established customer network within the Singaporean enterprise and corporate market.
+* Proven track record of achieving sales targets and closing cybersecurity deals.
+* Experience managing enterprise accounts and engaging senior-level decision-makers.
+* Strong experience in preparing proposals, responding to RFPs, and conducting commercial negotiations.
+* Excellent communication, presentation, relationship management, and negotiation skills.
+* Ability to work independently, generate new leads, and manage multiple sales opportunities.
+* Familiarity with CRM platforms and Microsoft Office applications.
+
+**Preferred Qualifications**
+
+* Experience working with cybersecurity service providers, MSSPs, system integrators, or cybersecurity consulting companies.
+* Existing relationships with CISOs, CIOs, IT Heads, and security decision-makers in Singapore.
+* Experience selling recurring cybersecurity services such as SOC, MDR, managed security, and security monitoring.
+* Familiarity with cybersecurity frameworks and regulatory requirements such as ISO 27001, NIST, PDPA, and relevant Singaporean cybersecurity regulations.
+* Exposure to cybersecurity vendors and technologies such as Microsoft Security, Palo Alto Networks, Fortinet, CrowdStrike, Check Point, Splunk, or similar solutions.
+* Cybersecurity or sales-related certifications would be an added advantage.
+* Experience selling cybersecurity solutions to BFSI, telecommunications, healthcare, manufacturing, energy, or government-linked organizations.
+
+Pay: $9,000.00 - $12,000.00 per month
 
 Benefits:
 
-* Free parking
+* Health insurance
+* Parental leave
 * Professional development
 
-Application Question(s):
-
-* Are you willing to work overtime?
-* Are you willing to travel outstation (nationwide) to support for projects?
-
 Experience:
 
-* Technical support: 1 year (Preferred)
-* Electrical wiring: 1 year (Preferred)
+* Business Development Manager - Cybersecurity: 3 years (Required)
 
-License/Certification:
-
-* driving license (Preferred)
-
-Willingness to travel:
-
-* 75% (Preferred)
-
-Work Location: In person",,https://malaysia.indeed.com/cmp/Gloo-Sdn-Bhd,,,,,,,,,5.0,1,,,infrastructure,2026-12-27 03:08
-in-785214b06448f52c,indeed,https://sg.indeed.com/viewjob?jk=785214b06448f52c,https://www.efinancialcareers.sg/jobs-Singapore-Singapore-BankingFinancial_Services_Infrastructure_and_Network_Engineer.id25116753,Banking/Financial Services: Infrastructure and Network Engineer,The Resolute Hunter Pte Ltd,"Singapore, S00, Singapore",2026-12-26,fulltime,,,,,,False,,,,marie@resolutehunter.com,"**THE COMPANY**
-
-This bank is expanding and further strengthening their position. Currently, they seek for an Infrastructure and Network Engineer to be part of their IT Team.
-
-**JOB RESPONSIBILITIES**
-
-* Provide Level 2 and Level 3 technical support
-* Perform root cause analysis for infrastructure, network and security issues
-* Support Bank’s IT Infrastructure (Active Directory, Windows Server, Group Policy, DNS, DHCP etc.)
-* Ensure smooth running of network (Cisco, Palo Alto, Juniper network devices, firewalls, VPNs, wireless networks, and LAN/WAN)
-* Perform penetration test, vulnerability assessments, patch management and cybersecurity incident response duties etc.
-* Maintain, back up and troubleshoot Microsoft SQL Server
-* Maintain ESXi/ VMware vSphere/ environments, including disaster recovery support, virtual machines, performance monitoring and backup
-* Manage cloud platforms e.g. Microsoft Azure AWS to ensure efficiency
-* Improve operational efficiency by ensuring smooth running of automation scripts using VBScript, PowerShell, or other scripting languages etc.
-* Protect systems via Microsoft Defender and other security technologies against cybersecurity threats
-* Ensure compliance of bank’s internal and external policies (MAS TRM, ABS Cybersecurity Guidelines, MAS Cyber Hygiene Notice)
-* Handle business continuity exercise or disaster recovery planning and testing
-* Be part of regulatory reviews, internal and external audits, risk assessment etc.
-* Participate in other IT projects and system migrations
-* Document policies and procedures
-
-**JOB REQUIREMENTS**
-
-* Diploma or Degree in IT/Information Technology/Information Security/Computer Science or any other relevant IT education
-* Minimum 5 years of Infrastructure and Network and IT security experience with banks or financial services
-* Hands on experience in Network infrastructure, Windows Servers, Microsoft Intune, SQL Database, Active Directory, Vmware, Cloud platforms
-* Independent, solutions-oriented, proactive, team player, has good interpersonal and communication skills
-
-If you would like to explore this opportunity, please email your resume in Microsoft Word format to marie@resolutehunter.com
-
-We thank you for your interest and will contact shortlisted candidates for more detailed discussion.
-
-For more job openings, please visit our website at https://resolutehunter.com/opportunities/
-
-EA Licence 18C9105
-
-EA Reg R1105305",,https://sg.indeed.com/cmp/The-Resolute-Hunter-Pte-Ltd,,,,,,,,,,,,,infrastructure,2026-12-27 03:08
-in-38df45945271b70b,indeed,https://sg.indeed.com/viewjob?jk=38df45945271b70b,https://www.mycareersfuture.gov.sg/job/ea37b0912022ba361e3bf0e7bef7526e,Fashion Retail and Brand Administration Associate,Integrated Retail Management Consulting Pte. Ltd.,"Ang Mo Kio, S00, Singapore",2026-12-26,fulltime,direct_data,monthly,1600.0,2200.0,SGD,False,,,,,"Company Overview
+Work Location: In person",,https://sg.indeed.com/cmp/Skill-Quotient-Technologies-Inc,,https://skillquotientgroup.com/,"Kuala Lumpur, Malaysia","1,001 to 5,000",,,,,4.3,3.0,,,cloud operations,2026-12-28 03:41
+in-872ceab7075d4af7,indeed,https://sg.indeed.com/viewjob?jk=872ceab7075d4af7,https://www.mycareersfuture.gov.sg/job/4732af8b13a1f68dfaba826df71924ac,Accounting Associate / Senior Associate,SEARCH AVENUE PRIVATE LIMITED,"Geylang, S00, Singapore",2026-12-27,fulltime,direct_data,monthly,3300.0,4500.0,SGD,False,,,,,"**Location:**  
+Bendemeer
   
   
-Integrated Retail Management Consulting Pte. Ltd. is a leading IT and business service provider in Asia Pacific, specializing in retail, F&B, consumer services, and packaged goods. We deliver scalable IT solutions powering over 3,000 stores and US$1 billion in commerce.
+**Employment Type:**  
+Full-time
   
   
-Job Summary
+**Working Hour:**  
+Mon - Fri, 8.30am - 5.30pm
   
   
-This role supports retail sales activities for Anna Rainn, focusing on delivering excellent customer service and driving sales performance.
+Our client is a Singapore-based professional services firm that primarily provides outsourced accounting and business support services. They are looking for a detail-oriented
   
   
-Responsibilities
+Accounting Associate / Senior Associate
   
   
-Engage customers to assess their needs and recommend suitable products to increase sales
-  
-  
-Maintain attractive product displays and store appearance to enhance customer engagement
-  
-  
-Process sales transactions accurately and efficiently to ensure smooth checkout experiences
-  
-  
-Collaborate with team members to achieve sales targets and provide excellent customer service
-  
-  
-Respond promptly to customer inquiries and resolve issues to maintain high satisfaction levels
-  
-  
-Preferred competencies and qualifications
-  
-  
-Basic Chinese conversation skills to assist customers who speak Chinese (preferred to support customer interaction)
-  
-  
-INTEGRATED RETAIL MANAGEMENT CONSULTING PTE. LTD.
-  
-  
-www.integratedretail.com
-  
-  
-Integrated Retail is a leading information technology and business service provider in the Asia Pacific region, with focus on consumer businesses: Retail, F&B, Consumer Services like Spa and Salons and Consumer Packaged Goods.
-  
-  
-Our
-  
-  
-solutions power over 3,000 store fronts and power over US$ 1 billion of commerce across physical stores and online e-commerce stores.
-  
-  
-We provide best of the breed information technology (IT) solutions comprising: Software; Hardware; Infrastructure; Consulting; Implementation and Support Services and Business Transformation Services.
-  
-  
-Through our partnership with several best of the breed product vendors, we are capable of creating, deploying and supporting scalable, robust and functionally rich solutions that are capable of supporting your consumer business’ needs today, and in future.
-  
-  
-We are capable of supporting your businesses across Asia through our on-ground and multi-lingual support team.",,https://sg.indeed.com/cmp/Integrated-Retail-Management-Consulting-Pte.-Ltd.,,,,,,,,,,,,,infrastructure,2026-12-27 03:08
-in-305ad4b79988d3a6,indeed,https://sg.indeed.com/viewjob?jk=305ad4b79988d3a6,https://www.efinancialcareers.sg/jobs-Singapore-Singapore-Core_Developer_-_China_Desk.id25118790,Core Developer - China Desk,Virtu Financial,"Singapore, S00, Singapore",2026-12-26,fulltime,,,,,,False,,,,,"Virtu is a leading financial firm that leverages cutting edge technology to offer liquidity to the global markets and innovative, transparent trading solutions to our clients. As a market maker, Virtu provides deep liquidity that helps to create more efficient markets around the world. Our market structure expertise, broad diversification, and execution technology enables us to provide competitive bids and offers in over 19,000 securities, at over 235 venues, in 36 countries worldwide.
-  
-  
-**The Role:**
-  
-  
-Our Software Development team creates powerful trading tools, which facilitate the operation of a high-performance system, deployed in financial marketplaces around the world. The Core Development team focuses on the design of our trading system's core order management protocol, managing internal message processing as well as connectivity to external trading destinations, ensuring all trades flow in and our of our system smoothly and at the optimal speed.
-  
-  
-**Key Skills:**
-  
-
-* Mastery of modern C++ programming.
-* Experience with Java programming
-* Between 1 - 3 years of work experience preferred (talented graduates will be considered)
-* Extensive experience developing in a Linux environment.
-* Experience working with complex networking infrastructure (i.e. how data transverses a network, TCP, UDP, etc.)
-* Strong understanding of computer performance analysis
-* Experience programming in high transaction environments and low-latency systems
-* Experience in distributed and/or highly concurrent systems is a plus.
-* Experience in low-latency systems and/or high transaction environments is a plus.
-* Interest in trading and financial markets.
-* Proficiency in spoken and written Mandarin is required to support the China market and communicate with Mandarin stakeholders
-* Experience working with Chinese exchanges
-* Enjoy working in a fast-paced, dynamic environment.
-* Excellent communication skills are required.
-* Candidates outside banking and finance preferred.
-
-  
-Virtu Financial is an equal opportunity employer, committed to a diverse and inclusive workplace, welcoming you for who you are and does not discriminate on the basis of race, national origin, gender, gender identity, sexual orientation, protected veteran status, disability, age, or other legally protected status.",Banks And Financial Services,https://sg.indeed.com/cmp/Virtu-Financial,,http://www.virtu.com,"New York City, United States",51 to 200,$500M to $1B (USD),,,,3.4,15.0,,,infrastructure,2026-12-27 03:08
-in-3aacfd3a023f6407,indeed,https://malaysia.indeed.com/viewjob?jk=3aacfd3a023f6407,,Waiter/Waitress,Plaza OSK (KL Sales Office),"Kuantan, M06, Malaysia",2026-12-26,fulltime,direct_data,monthly,1700.0,,MYR,False,,,,,"**Requirements:**  
-**- Able to work in Chinese Kitchen (Halal) for preparation of Dim Sum production.**
-
-**- Able to work on split shift (10.30 AM - 2.30 PM) & (6.00 PM - 10.00 PM). Split allowance will be given.**
-
-Standard Job Responsibilities:
-
-1. Punctual, efficient and above all courteous, assumes a pleasing and helpful attitude towards each guest, and speaks in a clear voice to other employees.
-
-2. Must be always well groomed and neatly dressed in the prescribed uniform. While on duty, never wear any jewellery except that which is permitted as per the Resort’s grooming standard for uniformed employee.
-
-3. Handles guest complaints, and if necessary, refer them to Assistant Manager for follow-up and corrective action. Must relay any customer complaints, regardless how small, to the Manager or Supervisor on duty.
-
-4. Always be aware of his/her schedule. Must be punctual and must give adequate notice whenever serious circumstances prevent him/her from adhering to schedule.
-
-5. A waiter/waitress must be familiar with the Resort, the restaurant within the hotel, and especially with the outlet he/she is working in order to answer questions quickly and accurately to guests.
-
-6. The waiter/waitress is responsible for all service at his/her station/outlet
-
-7. Waiter/waitress greets arriving guest(s) in a pleasant manner, making them feel welcome and at ease. He/she leads them to the assigned table and addresses guest(s) by name when the hostess leads the guest(s) to the table.
-
-8. Waiter/waitress never uses equipment for any purpose for which it is not intended, either by House rule or by custom.
-
-9. Waiter/waitress is aware of all House rules, and he/she not only obeys them but assists in enforcing them. He/she must conduct in a manner that so encourages fellow employees to do likewise.
-
-10. Any other duties task as and when assigned or required from time to time
-
-Key Responsibilities/Major Tasks:
-
-1. Ensures high standards of personal presentation and grooming.
-
-2. Exercises responsible behaviour at all times and positively representing the hotel management team.
-
-3. Reads the hotel's Employee Handbook and have an understanding of and adhere to the hotel's rules and regulations and in particular, the policies and procedures relating to fire, hygiene, health and safety.
-
-4. Attends training sessions and meetings as and when required.
-
-5. Carries out any other reasonable duties and responsibilities as assigned.
-
-Job Types: Full-time, Fresh graduate
-
-Pay: From RM1,700.00 per month
-
-Benefits:
-
-* Free parking
-* Meal provided
-
-Work Location: In person",,https://malaysia.indeed.com/cmp/Plaza-Osk-(kl-Sales-Office),,,,,,,,,,,,,IT service manager,2026-12-27 03:08
-in-f796fd46de624b96,indeed,https://sg.indeed.com/viewjob?jk=f796fd46de624b96,https://www.mycareersfuture.gov.sg/job/e773706a4276165268f2fd65c8cfb97a,Software Test Manager (Manual & Functional Testing),THE EDGE CONTRACTING SERVICES PTE. LTD.,"Outram, S00, Singapore",2026-12-26,contract,direct_data,monthly,5000.0,8500.0,SGD,False,,,,,"We are looking for an experienced IT Test Manager to lead and manage end-to-end software testing activities across multiple enterprise IT projects.
-  
-  
-You will be responsible for test strategy, planning, execution, resource management and quality assurance governance. This role requires strong technical testing expertise, hands-on experience in manual and functional testing, and the ability to lead testing teams while managing multiple stakeholders.
+to manage full sets of accounts for a portfolio of clients. This role offers exposure to a wide range of accounting, payroll, and compliance functions in a dynamic environment.
   
   
 Key Responsibilities
   
   
-Test Strategy and Management
+Handle full set of accounts for multiple clients, ensuring timely and accurate recording of transactions
   
   
-Lead end-to-end testing activities across multiple IT projects, including SIT, UAT, functional, regression and integration testing.
+Manage daily accounting operations, including AP/AR and general ledger
   
   
-Develop test strategies, test plans, schedules and resource estimates based on project requirements and risks.
+Process payroll and handle quarterly GST submissions
   
   
-Define test scope, objectives, deliverables, entry and exit criteria, and quality gates.
+Review and process client expenses in accordance with company policies
   
   
-Identify testing dependencies, risks and constraints, and implement appropriate mitigation measures.
+Prepare account reconciliations, schedules, and management reports (including cash flow)
   
   
-Ensure testing deliverables are completed within agreed timelines and quality standards.
+Perform month-end closing and ensure timely financial reporting
   
   
-Test Execution and Quality Assurance
+Prepare unaudited financial statements in compliance with SFRS
   
   
-Oversee and participate in the preparation and execution of test scenarios, test cases and test data.
+Liaise with auditors, tax agents, and regulatory bodies (e.g. ACRA, IRAS)
   
   
-Ensure requirements traceability and adequate test coverage of critical business processes and system integrations.
+Support ad-hoc assignments as required
   
   
-Lead defect triage, investigation, tracking and resolution activities.
+Requirements
   
   
-Perform and oversee manual and functional testing, leveraging automation tools such as Playwright where applicable.
+Diploma/Degree in Accounting, Finance, or ACCA (or equivalent)
   
   
-Monitor testing progress, defect trends, quality metrics and outstanding issues.
+Minimum 2-4 years of relevant experience
   
   
-Assess testing outcomes and residual risks, and provide recommendations on release readiness.
+Prior experience in accounting, audit, or tax firms is an advantage
   
   
-Team and Resource Management
+Skills & Competencies
   
   
-Lead, mentor and manage a team of manual and functional testers across multiple projects.
+Good knowledge of Singapore compliance requirements (ACRA, IRAS, CPF)
   
   
-Plan and allocate testing resources based on project priorities, timelines and team capacity.
+Familiar with cloud accounting software (e.g. QuickBooks, Xero, JustLogin)
   
   
-Provide technical guidance and coaching to improve testing capabilities and delivery quality.
+Proficient in Microsoft Office applications
   
   
-Monitor team performance, workload and deliverables.
+Strong attention to detail and ability to meet deadlines
   
   
-Stakeholder and Vendor Management
+Self-motivated, responsible, and able to work independently
   
   
-Collaborate with Project Managers, Business Analysts, developers, business users and external vendors.
+Good communication and interpersonal skills
   
   
-Coordinate test environment readiness, test data preparation and testing dependencies.
+To apply, kindly click APPLY NOW to submit your latest CV.
   
   
-Facilitate testing meetings, defect reviews and progress discussions.
+We regret that only shortlisted candidates will be notified.
   
   
-Provide regular updates on testing progress, risks, issues and quality metrics.
+Search Avenue Pte Ltd
   
   
-Support business stakeholders throughout UAT planning and execution.
+**EA License No.:** 25C2695
   
   
-Test Governance and Continuous Improvement
+**EA Registration No.:** R25157669 [Amanda Wee]
   
   
-Ensure adherence to established testing frameworks, IT governance and documentation standards.
+At Search Avenue Pte Ltd, we believe recruitment is more than just filling positions — it’s about building futures. Founded by two passionate individuals with over 12 years of recruitment experience, Search Avenue was born out of a shared vision: to raise the standards of recruitment through integrity, innovation, and unwavering dedication to people.
   
   
-Maintain testing documentation, execution evidence, defect records and test completion reports.
+We are deeply committed to understanding the evolving needs of both employers and candidates. Our approach combines advanced technology with a human touch, ensuring personalized, efficient, and meaningful hiring experiences. Whether it’s permanent placements, executive searches, or talent mapping, our mission remains the same — to connect top-tier talent with companies that value diversity, capability, and culture fit.
   
   
-Drive improvements through process standardisation, reusable test assets, automation and AI-assisted testing.
+Driven by our founders’ belief in work-life harmony, we champion flexible career opportunities and inclusive workplaces. Our goal is to empower individuals to thrive in their careers while honoring their personal commitments — and to help businesses grow stronger through passionate, high-performing teams.
   
   
-Promote risk-based testing and consistent quality assurance practices.
+At Search Avenue, recruitment is our craft — and people are our purpose.",,https://sg.indeed.com/cmp/Search-Avenue-Private-Limited,,,,,,,,,,,,,cloud operations,2026-12-28 03:41
+in-219871f867d799eb,indeed,https://malaysia.indeed.com/viewjob?jk=219871f867d799eb,,Assistant Manager - Administration [Near MRT],Parkson Credit Sdn Bhd,"Kuala Lumpur, M14, Malaysia",2026-12-28,fulltime,direct_data,monthly,5500.0,6000.0,MYR,False,,,,,"* **Operations & Team Leadership:** Lead and oversee general office administration, ensuring seamless daily operations; supervise, mentor, and review the work of junior administrative staff (if applicable).
+* **Claims & Financial Controls:** Oversee employee claims verification and approval workflows for accuracy, timeliness, and audit readiness; flag policy exceptions and recommend controls.
+* **Procurement, Assets & Contracts:** Manage office supply budgets, equipment lifecycle, and service contracts; negotiate renewals, evaluate vendor performance, and control recurring costs.
+* **Stakeholder & Vendor Management:** Act as the primary escalation point with vendors, service providers, and building management for facilities, maintenance, tenancy, and compliance matters.
+* **Governance & Documentation:** Maintain structured physical and digital filing systems; establish, update, and enforce administrative SOPs and company policy compliance.
+* **Cross-Functional Support:** Partner with HR, Finance, and department heads on onboarding logistics, office projects, and ad hoc management initiatives.
+
+**Requirements**
+
+* Bachelor's degree in Business Administration, Management, or a related field.
+* Minimum **4 to 6 years** of relevant administrative experience, including at least **1 to 2 years** in a supervisory, lead, or senior executive capacity.
+* Proven track record in vendor coordination, budget/cost awareness, and SOP or workflow improvement.
+* Strong organisational, problem-solving, and stakeholder communication skills.
+* High integrity and discretion when handling confidential company and employee data.
+* Able to work on-site in the **Bukit Bintang** area (walking distance to monorail and MRT).
+
+Pay: RM5,500.00 - RM6,000.00 per month
+
+Benefits:
+
+* Additional leave
+* Health insurance
+* Opportunities for promotion
+* Professional development
+
+Application Question(s):
+
+* How much notice are you required to give your current employer?
+* What's your expected monthly basic salary?
+
+Education:
+
+* Bachelor's (Required)
+
+Experience:
+
+* supervisory, lead: 3 years (Required)
+
+Work Location: In person",,https://malaysia.indeed.com/cmp/Parkson-Credit-Sdn-Bhd,,https://www.parksoncredit.com.my,Kuala Lumpur,,,,,,3.3,11.0,,,project manager,2026-12-28 03:41
+in-01e88619511152ef,indeed,https://malaysia.indeed.com/viewjob?jk=01e88619511152ef,,HR Asisstant,Kasihku Marketing Sdn Bhd,"Alor Setar, M02, Malaysia",2026-12-28,fulltime,direct_data,monthly,1700.0,2000.0,MYR,False,,,,,"1. Recruitment & Talent Acquisition (Primary Responsibility)
+
+* Manage and coordinate the full recruitment cycle, including job postings, candidate sourcing, application screening, interview arrangements, selection coordination and hiring.
+* Identify suitable candidates through various recruitment channels, platforms, job portals, social media and other sourcing methods.
+* Conduct initial candidate screenings, background checks and reference checks to assess candidates' suitability.
+* Work closely with Hiring Managers and department heads to identify manpower requirements, understand job specifications and ensure timely fulfilment of vacancies.
+* Manage and maintain recruitment platforms, job advertisements, candidate databases and recruitment records.
+* Coordinate interview sessions between candidates and Hiring Managers, including interview scheduling, candidate communication and follow-ups.
+* Ensure a smooth and professional candidate experience throughout the recruitment process.
+
+2. Employee Onboarding & Orientation
+
+* Coordinate and facilitate new employee onboarding, including induction, orientation, briefing and necessary employment documentation.
+* Ensure all onboarding arrangements are completed before the employee's commencement date.
+* Coordinate with relevant departments to arrange workstations, email accounts, access cards, equipment and other necessary facilities for new employees.
+
+3. Employee Engagement & Company Activities
+
+* Plan, organise and coordinate employee engagement activities, company events, celebrations and staff appreciation programmes.
+* Develop and implement employee engagement initiatives to encourage participation, improve employee satisfaction and foster a positive working environment.
+* Assist in evaluating employee participation and feedback to improve future engagement activities.
+
+4. Performance Management & Employee Relations
+
+* Support the administration and coordination of employee assessments, appraisals and performance reviews.
+* Assist in maintaining employee-related records, including employment status, benefits, grievances and disciplinary matters.
+* Assist in managing employee exit processes, including preparation of termination documentation, clearance procedures and exit interviews.
+* Provide administrative support for employee-related matters and HR initiatives as required.
+
+5. HR Documentation, Reporting & Administration
+
+* Maintain and update employee files, HR databases, recruitment records and other relevant HR documentation.
+* Prepare recruitment reports, HR reports, training materials, presentations, workflow guidelines, process documentation and internal communication materials.
+* Ensure the confidentiality, accuracy and security of all HR-related information and documentation.
+* Perform general HR administrative and clerical duties to support daily HR operations.
+
+6. General HR Support & Other Responsibilities
+
+* Provide HR support and assistance to other departments to ensure smooth coordination of HR-related matters.
+* Assist in HR projects, process improvements and other departmental initiatives as assigned.
+* Perform any other duties and responsibilities as assigned by Management from time to time.
+
+**Requirement:**
+
+✅ Diploma/Bachelor’s degree in Human Resources, Business Administration, Psychology, or a related field
+
+✅ 1-2 years of experience in HR is preferred.
+
+✅ Strong communication skills in Bahasa Malaysia & English (written and spoken).
+
+✅ Highly organized, proactive, and able to work independently.
+
+✅ Able to handle confidential info & work under pressure.
+
+✅ Able to work effectively in a fast-paced environment.
+
+✅ Must have experience in recruitment and hiring processes.
+
+✅ Must have experience in assisting with training, learning & development, and employee engagement activities.
+
+Job Type: Full-time
+
+Pay: RM1,700.00 - RM2,000.00 per month
+
+Ability to commute/relocate:
+
+* Alor Setar: Reliably commute or planning to relocate before starting work (Preferred)
+
+Application Question(s):
+
+* Do you have any experience in employee engagement?
+
+Experience:
+
+* Recruiting: 1 year (Preferred)
+
+Location:
+
+* Alor Setar (Preferred)
+
+Work Location: In person",,https://malaysia.indeed.com/cmp/Kasihku-Marketing-Sdn-Bhd,,,,,,,,,3.0,4.0,,,project manager,2026-12-28 03:41
+in-f2889d0e28760614,indeed,https://malaysia.indeed.com/viewjob?jk=f2889d0e28760614,https://jobs.smartrecruiters.com/DeliveryHero/744000169068238-manager-vendor-experience-process,"Manager, Vendor Experience Process",Delivery Hero,"Kuala Lumpur, M14, Malaysia",2026-12-28,fulltime,,,,,,False,,,,,"**Company Description**
+
+foodpanda is part of the Delivery Hero Group, the world’s pioneering local delivery platform, our mission is to deliver an amazing experience—fast, easy, and to your door. We operate in around 65 countries worldwide. Headquartered in Berlin, Germany. Delivery Hero has been listed on the Frankfurt Stock Exchange since 2017 and is part of the MDAX stock market index.
+
+ **Job Description**
+
+As a Manager, Vendor Experience Process, you will be crucial in driving operational efficiency and continuous improvement across 16 markets in APAC, Europe, and Turkey. In this role, you will take ownership of high-impact process optimisation projects, apply Lean and Six Sigma methodologies, and work closely with cross-functional teams to ensure operational excellence is embedded into daily activities. Your expertise will help standardise processes, optimise workflows, and deliver measurable improvements, contributing to the organisation's long-term success.
+
+* Lead process improvement initiatives that drive efficiency and scalability across multiple regions. Support the design and documentation of Standard Operating Procedures (SOPs), ensuring consistency and alignment with best practices and regulatory standards.
+* Use Lean Six Sigma strategies to identify inefficiencies, streamline processes, and eliminate waste. Collaborate with cross-functional teams to ensure process improvements are aligned with Centre of Excellence (COE) goals.
+* Strategic Engagement Assist in implementing Balanced Scorecard metrics to measure performance and identify areas for improvement. Facilitate discussions with stakeholders to drive buy-in for proposed process changes and enhancements.
+* Use data and analytics to track progress and measure the success of continuous improvement initiatives.
+* Change Management & Stakeholder Collaboration Support adopting process changes and new organisational tools by assisting with change management activities.
+* Work with teams across 16 markets to understand local challenges and tailor operational excellence initiatives accordingly.
+* Partner with vertical functions like sales, marketing, and supply chain to align process improvements with broader business objectives.
+* Performance Tracking & Sustainability Track and analyse data to measure the success of initiatives, identify bottlenecks, and recommend refinements.
+* Develop metrics to assess ROI and ensure improvements have a lasting impact on the organisation.
+
+Requirements:
+
+* 4+ years of experience in process improvement, Lean Six Sigma, or program management. Solid experience in driving operational changes and working with cross-functional teams.
+* Strong analytical skills with the ability to use data to inform decisions and improve processes. Experience in using Lean and Six Sigma methodologies to optimise processes.
+* Effective communication and stakeholder management skills.
+* Experience in developing and enforcing policies and procedures to ensure operational integrity.
+* Proven ability to analyse large datasets using data analysis tools such as SQL, Excel, Python, or similar.
+* Experience using data visualisation tools (e.g., Tableau, Power BI) to report on key performance metrics and identify trends.
+* Ability to interpret complex data sets to drive insights and inform decision-making processes. Preferred Experience Experience in Shared Service Centers, call centre operations, or similar environments.
+* Familiarity with Balanced Scorecard and other performance management frameworks. Analytical mindset with a strong focus on data-driven decision-making and risk mitigation.
+* Strong attention to detail and a proactive approach to identifying and addressing issues before they escalate.
+* Experience working with legal and security teams to mitigate risk and maintain regulatory compliance.",Internet And Software,https://malaysia.indeed.com/cmp/Delivery-Hero,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/a9a3fbedef9fe973ac35741250add19d,https://bit.ly/3bYJHPP,"Oranienburger Straße 70 
+10117 Berlin","10,000+",$500M to $1B (USD),"As the world’s leading local delivery platform, our mission is to deliver an amazing experience, fast, easy, and to your door.",,,3.9,65.0,,,project manager,2026-12-28 03:41
+in-7652d72db3c71d94,indeed,https://malaysia.indeed.com/viewjob?jk=7652d72db3c71d94,https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/236661,Human Resources & Learning Officer - Conrad Kuala Lumpur,Hilton,"M14, Malaysia",2026-12-27,fulltime,,,,,,False,,,,,"**Exceptional Hospitality Starts with You**
+
+Picture yourself brightening someone’s day. When you join our Hotels team, that’s exactly what you’ll do every time you come to work! You are responsible for assisting with the administrative and clerical duties of the Human Resources department, management of team member files, support of the hiring process, onboarding of new hires, coordination of training activities, and so on. As a **Human Resources Officer** , you’re not just providing support to HR department managers – you’re spreading the light and warmth of hospitality by delivering memorable experiences that make the stay for every guest.
+
+  
+
+Here’s what you’ll do during a typical day:
+
+* **Provide exceptional front office support:** Welcome and assist guests, applicants, and team members with prompt, professional, and courteous service
+* **Support daily office operations:** Provide administrative support such as word processing, data entry, filing, and copying to support HR department operations
+* **Manage communication:** Handle phone calls, emails, mail processing, and meeting coordination
+* **Coordinate travel arrangements:** Organize and manage bookings for HR department managers
+* **Support special projects:** Assist with departmental initiatives or ad-hoc assignments
+
+  
+
+At Hilton, our core values define what it takes to succeed here and guide the qualities we look for in every team member:
+
+A passion for spreading the light and warmth of **Hospitality** . Acting with **Integrity** and always doing the right thing. Inspiring others through **Leadership** . A belief that **Teamwork** drives the best outcomes. A sense of **Ownership** and accountability. And a focus on the **Now** , bringing urgency and discipline to every moment, knowing it can make a lasting impact.
+
+In addition, this role requires the following minimum qualifications:
+
+* Relevant work experience in human resources and administrative.
+* Proficient in the use of the Microsoft Office suite.
+* Demonstrates knowledge of fundamental labor laws and employment regulations, or exhibits a willingness to learn about them
+
+  
+
+**Join an Award-Winning Workplace Culture**
+
+At Hilton, we don’t just deliver exceptional experiences for our guests—we build an exceptional workplace for the Team Members who make it all possible. As a global leader in hospitality, we’ve welcomed more than 3 billion guests worldwide, all while staying true to our founding vision: to fill the earth with the light and warmth of hospitality.
+
+Our award-winning culture has earned us repeated recognition on the World’s Best Workplaces list by Great Place to Work and Fortune. With our suite of world-class brands , and a company-wide commitment to providing the best stay for every guest, we’re setting new standards for the future of travel.
+
+Whether you’re starting your career or exploring something new, Hilton supports your journey every step of the way. Come for the job, stay for the career—and help us make every stay a little more magical.
+
+Curious about life at Hilton? Explore our Careers Blog to see why we’re more than a great place to stay—we’re a great place to work.",,https://malaysia.indeed.com/cmp/Hilton,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/67d95ec49ffd4b48a4ff63c575414863,https://jobs.hilton.com,"McLean, VA","10,000+",more than $10B (USD),"The possibilities are endless with a career at Hilton, the #1 Hospitality Company ranked by Great Place to Work. Come for the job, thrive in your career, and enjoy the journey of Making The Stay!",,,4.0,17391.0,,,project manager,2026-12-28 03:41
+in-f37a0a51a47aca22,indeed,https://malaysia.indeed.com/viewjob?jk=f37a0a51a47aca22,https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/236669,Senior Digital & Marketing Manager - Waldorf Astoria Kuala Lumpur,Hilton,"M14, Malaysia",2026-12-27,fulltime,,,,,,False,,,,,"**Exceptional Hospitality Starts with You**
+
+Picture yourself brightening someone’s day. When you join our Hotels team, that’s exactly what you’ll do every time you come to work! You will be developing strategic marketing plans for the hotel and then overseeing the implementation and execution of the various efforts associated with the marketing plan. This might include evaluating the results of different marketing campaigns, spearheading market research efforts, or coordinating initiatives across a variety of channels. As a **Senior Digital & Marketing Manager,** you’re not just executing marketing campaigns to drive revenue growth – you’re spreading the light and warmth of hospitality by delivering memorable experiences that make the stay for every guest.
+
+  
+
+Here’s what you’ll do during a typical day:
+
+* Develop and execute digital marketing strategies aligned with the hotel's commercial objectives.
+* Strengthen the hotel's online presence across website, social media, search engines and other digital platforms.
+* Lead content creation, digital storytelling and social media campaigns to drive audience engagement.
+* Manage SEO, SEM, paid advertising and digital campaigns to increase visibility and conversion.
+* Drive marketing initiatives to promote suites, restaurants, bars, spa and events.
+* Monitor digital performance, analyse insights and optimise campaigns to maximise revenue and ROI.
+* Ensure all marketing communications align with Hilton brand standards and Waldorf Astoria's luxury positioning.
+* Collaborate with Sales, Revenue Management and Operations to support business objectives.
+* Manage marketing budgets, external agencies and strategic partnerships.
+* Lead, coach and develop the marketing team to achieve departmental goals.
+
+  
+
+At Hilton, our core values define what it takes to succeed here and guide the qualities we look for in every team member:
+
+A passion for spreading the light and warmth of **Hospitality** . Acting with **Integrity** and always doing the right thing. Inspiring others through **Leadership** . A belief that **Teamwork** drives the best outcomes. A sense of **Ownership** and accountability. And a focus on the **Now** , bringing urgency and discipline to every moment, knowing it can make a lasting impact.
+
+In addition, this role requires the following minimum qualifications:
+
+* Degree in Marketing, Digital Marketing, Communications, Hospitality, or related field
+* Minimum 3–5 years of marketing experience, preferably in hospitality
+* Proven expertise in digital marketing (SEO, SEM, email, social media)
+* Strong content creation and brand management skills
+* Experience in campaign planning, execution, and performance analysis
+* Proficiency in marketing tools and hotel systems (e.g., Salesforce, OnQ)
+* Excellent communication, project management, and analytical skills
+
+  
+
+**Join an Award-Winning Workplace Culture**
+
+At Hilton, we don’t just deliver exceptional experiences for our guests—we build an exceptional workplace for the Team Members who make it all possible. As a global leader in hospitality, we’ve welcomed more than 3 billion guests worldwide, all while staying true to our founding vision: to fill the earth with the light and warmth of hospitality.
+
+Our award-winning culture has earned us repeated recognition on the World’s Best Workplaces list by Great Place to Work and Fortune. With our suite of world-class brands , and a company-wide commitment to providing the best stay for every guest, we’re setting new standards for the future of travel.
+
+Whether you’re starting your career or exploring something new, Hilton supports your journey every step of the way. Come for the job, stay for the career—and help us make every stay a little more magical.
+
+Curious about life at Hilton? Explore our Careers Blog to see why we’re more than a great place to stay—we’re a great place to work.",,https://malaysia.indeed.com/cmp/Hilton,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/67d95ec49ffd4b48a4ff63c575414863,https://jobs.hilton.com,"McLean, VA","10,000+",more than $10B (USD),"The possibilities are endless with a career at Hilton, the #1 Hospitality Company ranked by Great Place to Work. Come for the job, thrive in your career, and enjoy the journey of Making The Stay!",,,4.0,17391.0,,,project manager,2026-12-28 03:41
+in-e4778cacfa22507b,indeed,https://malaysia.indeed.com/viewjob?jk=e4778cacfa22507b,https://careers.ifrc.org/lumesse_jobdescription.html?jobId=162845&jobTitle=Senior+Finance+Analyst,Senior Finance Analyst,International Federation of Red Cross and Red Crescent Societies,"Kuala Lumpur, M14, Malaysia",2026-12-27,,,,,,,False,,,,,"Vacancy No.
+
+S19614
+
+Category of Contract
+
+National
+
+Position Type
+
+National
+
+Application Deadline
+
+11/01/2027
+
+Job Posted On
+
+27/12/2026
+
+Duty Station
+
+Kuala Lumpur
+
+Country
+
+MALAYSIA
+
+Grade
+
+National Staff
+
+Duty Station Status
+
+N/A
+
+Accompanied Status
+
+N/A
+
+Duration
+
+12 months
+
+**Organizational Context**
+--------------------------
+
+The International Federation of Red Cross and Red Crescent Societies (IFRC) is the world’s largest humanitarian network, with 191 member National Red Cross and Red Crescent Societies. IFRC uses the Triple R – response, resilience and respect – to deliver on Strategy 2030. IFRC responds to disasters and crises, ensuring timely, coordinated and locally led humanitarian action. IFRC supports its members in building community resilience in the areas of climate and environment, health and wellbeing, and migration and displacement. IFRC promotes respect for our fundamental principles of humanity, impartiality, neutrality, independence, voluntary service, unity, and universality, including in our work on values, power and inclusion. The IFRC focuses throughout on our core mandate – our raison d’être – of strategic and operational coordination, humanitarian diplomacy, National Society development, and accountability.
+
+IFRC is led by its Secretary General and has its Headquarters in Geneva and five regional offices in Africa (Nairobi); the Americas (Panama); Asia Pacific (Kuala Lumpur); Europe (Budapest); and MENA (Beirut) as well as representation offices, service centres and delegations across the globe.
+
+The IFRC has a zero-tolerance policy on conduct that is incompatible with the aims and objectives of the Red Cross and Red Crescent Movement, including sexual exploitation and abuse, sexual harassment and other forms of harassment, abuse of authority, discrimination, and lack of integrity (including but not limited to financial misconduct). IFRC also adheres to strict child safeguarding principles.
+
+The Regional Finance Unit is responsible for the provision of quality financial services, quality control assurance, finance capacity building and technical advice. It is located in the Asia Pacific Regional Office based in Kuala Lumpur, Malaysia.
+
+**Job Purpose**
+---------------
+
+The Senior Finance Analyst is responsible for training and providing advice and support to country finance team in the provision of accounting services, ensuring financial control, financial reporting to relevant in‐country managers within a comprehensive management structure.
+
+Senior Finance Analyst will be under the overall control and technical direction of Regional Head Finance and Administration, and therefore accountable for the following with regards to IFRC’s Programmes, operations and Supplementary Services in Asia Pacific region:
+
+* Monthly Account Processes
+* Programme and Operational Support
+* Financial Management and Controllership
+* Control & Procedure
+* Treasury Management
+* Audit Support
+* Report & Analysis
+* Training & Team management
+* National Society Development
+
+**Job Duties and Responsibilities**
+-----------------------------------
+
+**Monthly Account Processes**
+
+* Monitor monthly closing of each country office by reviewing the balance sheets, checking the exception reports and validating the financial information.
+* Reviewing the projects financial management status report and highlighting issues and follow up.
+* Prepare, review and submit accurate and timely cash requests analysis
+* Validation on Co/CCST detail cash need analysis on monthly basis.
+* Ensure timely reporting/invoicing and collection of receivables.
+* Screening through monthly original supporting documents and field returns from country office and feedback if there were any discrepancies or anomalies.
+* Monitor financial key performance financial indicators on a monthly basis and provide advice and/or instruction to managers on how to improve.
+* Follow up on all the recommendations and/or findings until resolved. If required, it should be escalated to the Head of Office if no action has been taken.
+* Regular skype calls with country finance managers to understand better the field context and challenges to provide adequate support.
+* Enforce compliance to IFRS 16 with quality review of lease information and record, validation of accounting and follow up with corrective action.
+* Support DCC with validation of Emergency/DREF financial information on a monthly basis.
+* Ensure and validate with the quarterly submission of personal expenditure authorizations of CO/CCST to the Regional Director for approval.
+* Advise SMT on relevant actions contributing to the achievement of financial KPI target.
+* Monitoring CCST/CO support services spending through SOSC performance.
+* Minimise the refund of income to donor with early alerts on pledge implementation.
+* Monitor outstanding pledges and follow‐up with Appeal Managers and Partnerships and Resource Development to ensure timely collection.
+* Enforce Finance systems security control through monitoring of accesses and capabilities.
+* Maintenance of coding information (Create/Freeze/Close/ Project/Appeal/Supplier/NS codes etc).
+* Validation of donor pledge report, ops report, final report for Emergency/DREF.
+* Mitigate the risk of financial losses through close follow up of dormant balance sheet accounts.
+* Maintain reliable record management system (Filing, archiving, document movement and traceability).
+
+**Programme and Operational Support**
+
+* Participate in Joint Taskforce for major operations in the region, providing financial risk and management advice and guidance.
+* Support the timely development and authorisation of Operating Budgets, and related expenditure authorisations.
+* Work with Country and Country Cluster offices to ensure expedited cash transfers in support of programmes andoperation.
+* Support the Country and Country Cluster offices with the timely execution of
+* contracts with National Societies with a view to enabling timely programme and
+* operational implementation.
+* Guide implementation of cash‐based programmes in compliance with standard operating procedures, including selecting financial service providers to enable programme delivery.
+
+**Job Duties and Responsibilities (continued)**
+-----------------------------------------------
+
+**Financial Management and Controllership**
+
+* Coordinate the timely/quality preparation of operating and programme budgets.
+* Manage the day‐to‐day processing of transactions in accordance with established procedures.
+* Oversee budget review and revision process.
+* Lead the month‐end financial close process for the Region in compliance with policies and procedures.
+* Lead the year‐end financial close process for the Region ensuring timeliness and accurate closing of accounts in compliance with International Financial Reporting Standards.
+
+**Control & Procedure**
+
+* Provide continuous guidance, advice and support to finance staff in country office regarding financial processes, systems, procedure and guidelines.
+* Initiate policy, process and procedural review with a view to maintaining a sound internal control environment while creating an enabling environment for programmes and operations;
+* Provide finance validation on various agreements, cash pledges, contracts, project agreements, memorandum of understanding and staff request as per the contract matrix and authorisation procedure (just to mention some of them)
+* Provide finance validation to income transactions such as income reallocations between projects and others.
+* Provide finance validation to the supplementary administrative service invoices to be sent to Geneva.
+* Involve in validating the accuracy of information on budget & project expenditure approval request (PEAR) before loading into the system and provide advice to managers on budgetary matters.
+* Enforce treasury control with regular testing of SOD, and adherence to cash disbursement limit.
+* Validation of high value escalated payment to NS and supplier.
+* Ensure bank signatories reflect authorized segregation of duties and that bank signatories are aware of and abide by their responsibilities and authorities.
+* Perform control on the accuracy of expenditure mapping according to IFRC result matrix (output and activity code).
+* Support the development risk registers with financial inputs.
+
+**Treasury Management**
+
+* Review CO/CCST treasury account balances and ensure monthly bank & petty cash reconciliations are correctly completed with minimal dormant items.
+* Follow up on request to open and close CO/CCST bank accounts in a timely manner with a view to minimizing risk of loss.
+* Review and submit accurate and timely cash requests for all countries and operations ensuring sufficient cash flow to countries and operations.
+* Ensure timely reporting/invoicing and collection or provision of dormant receivables.
+* Investigate material exchange losses on bank and petty cash holdings.
+
+**Audit Support**
+
+* Coordinate field‐based audits with internal/external auditors and country finance management teams.
+* Prepare appeal, donor and contract audits as well as external annual audit missions with the retrieval and review of sampled documentation.
+* Liaise with country office to follow up on audit queries.
+* Provide technical input for management responses to the audit findings.
+* Follow‐up on implementation of Control Deficiencies/Performance Improvement Observations resulting from external and internal audit reports and provide timely update.
+* Support of the implementation of internal and external audit recommendations.
+* Through monthly account feedback review on the potential audit findings and propose correction.
+
+**Report & Analysis**
+
+* Work closely with country finance staff to ensure timely and accurate submission of donor reports.
+
+**Job Duties and Responsibilities (continued)**
+-----------------------------------------------
+
+* Provide finance validation to the financial reports or invoices required by donors.
+* Carry out field missions to each country office at least once a year as pre‐audit measure to ensure finance functions and controls are in place.
+* Assess projects from the risk management perspective to do an initial diagnostic and recommendations of the project managers, monitor the progress of the recommendations and implement internal controls to avoid, minimize, mitigate or reallocate the risks.
+* Support the implementation of internal and external audit recommendations.
+* Support auditors in terms of clarification or providing supporting documentation.
+* Briefing/de‐briefing in‐coming delegates and head of office.
+* Variance analysis to identify abnormal and unusual transactions.
+* Provide annual statistic and trend analysis to inform annual appeal process.
+* Support business continuity with 24/7 availability for disaster response budget validation.
+* Coordinate the preparation of Federation Wide Reports when it is required (e.g. large‐scale operations).
+
+  
+
+**Training and Team Management**
+
+* Facilitate/coordinate programmed managers finance training on financial management matters for various stakeholders as requested/required.
+* Train and supervise finance staff to ensure tasks and functions are completed in timely and efficient manner, within acceptable levels of quality and costs.
+* Take a lead role in setting up and supporting the finance function in a new operation and provide stop‐gap finance services to large‐scale emergencies.
+* Provide technical input on field finance staff appraisal.
+* Support improvements, good practice and continuous learning and knowledge sharing in the Country in the above areas of service delivery.
+* Encourage and promote a culture of continuous learning and sharing of best practices among the finance team
+* Act as an expert subject matter in advising field Finance staff Delegate/ Manager on policies, processes and procedures.
+
+**National Society Development**
+
+* Roll out the implementation of Working with Project Partners Capacity assessment for all countries in stages.
+* Support national societies where required on transparent and accountable calculation of costing policy.
+* Supporting the transition to the new Financial working modality with project partners (WWPP)
+* Supporting, as necessary, member National Society capacity building and development in matters of expertise (i.e. accounting, financial reporting and financial management)
+* Contribute to the partners capacity and risk assessment
+* Implement the new financial working modalities to manage and identified risks and enable the operation and programmed implementation.
+
+**Education & Experience**
+--------------------------
+
+*Required*
+
+* Bachelor's Degree in Finance, Accounting, Economics, Business Administration or other relevant disciplines
+* Minimum of 7-10 years work experience in (an international) financial role.
+* Management of a team - direct/or indirect reports
+* Developing budgets, plans and financial analysis
+* Management of an accounting services function
+* Communicating financial results to managers
+* Preparation for, conduct of an/or support to external financial audit
+
+*Preferred*
+
+* Master's Degree in Finance, Accounting or Business Administration would be an advantage
+
+**Knowledge, Skills and Languages**
+-----------------------------------
+
+*Required*
+
+* Ability to lead and manage in a diverse cultural context
+* Highly organised/time management
+* Effective team management, often from a distance
+* Advanced skills in computer productivity applications (Word, Excel, PowerPoint and Outlook)
+* Advanced knowledge of accounting concepts
+* Understanding of treasury management concepts
+* Financial management skills
+* Ability to effectively provide training on financial management matters
+* Demonstrated core proficiency in (a) digital communication & collaboration, (b) basic digital content creation, (c) digital safety & security, (d) data literacy, and (e) problem solving with technology (including responsible use of AI assistants.
+
+*Preferred*
+
+* Knowledge of International Financial Reporting Standards or equivalent
+    
+  Advanced knowledge of financial management and reporting applications (e.g. CODA and Business Objects)
+* Understanding of and commitment to IFRC’s mission and values.
+* Good command of another IFRC official language (French, Spanish or Arabic)
+
+**Competencies, Values and Comments**
+-------------------------------------
+
+**Values:** Respect for diversity; Integrity; Professionalism; Accountability
+
+**Core competencies:** Communication; Collaboration and teamwork; Judgement and decision making; National society and customer relations; Creativity and innovation; Building trust",,https://malaysia.indeed.com/cmp/International-Federation-of-Red-Cross-and-Red-Crescent-Societies,,https://www.ifrc.org,GENF,"501 to 1,000",$100M to $500M (USD),,,,4.3,25.0,,,project manager,2026-12-28 03:41
+in-e5ae97ef109bddb4,indeed,https://sg.indeed.com/viewjob?jk=e5ae97ef109bddb4,https://www.mycareersfuture.gov.sg/job/9eece4450f4ec278b9f251357f83534f,Project Coordinator,DEVOPSLABS PRIVATE LTD.,"Singapore, S00, Singapore",2026-12-27,fulltime,direct_data,monthly,7000.0,10500.0,SGD,False,,,,,"DevOpsLabs Private Ltd. is hiring a Project Coordinator for a 12-month contract in Singapore. You will work with project managers, delivery teams and vendors on technology projects. You will keep schedules current, follow up on outstanding actions and flag delays so teams can agree on next steps.
+  
+  
+Roles and responsibilities
+  
+  
+Maintain the project schedule with business, engineering, QA, infrastructure, security and operations teams. When a date changes, check which teams depend on it and update the affected milestones.
+  
+  
+Keep the risks, assumptions, issues and dependencies (RAID) log current. For each open issue, record the owner, due date and next action. Escalate overdue items to the program manager with a clear account of the delivery impact.
+  
+  
+Organise project meetings and workshops. Prepare agendas, record decisions and follow up with internal teams and external vendors on deliverables and approvals.
+  
+  
+Work with delivery leads and Scrum Masters to track sprint and release milestones. Update actions in Jira and keep decisions and project records accessible in Confluence.
+  
+  
+Prepare dashboards and management updates from current delivery data. Highlight what has changed since the last review, which milestones are at risk and which decisions management needs to make.
+  
+  
+Coordinate integration testing and user acceptance testing (UAT) schedules. Track defects and readiness checks through release rehearsals and cutover, then follow up with production support on outstanding stabilization actions.
+  
+  
+Experience and skills
+  
+  
+3–5 years of experience in project coordination, a project management office (PMO) or technology project support.
+  
+  
+Working knowledge of Agile, Scrum and project governance. Experience maintaining schedules, RAID logs and action trackers across business teams, technology teams and external vendors.
+  
+  
+Hands-on experience with tools such as Jira, Confluence, Microsoft Excel, PowerPoint and Teams. Ability to write concise management updates, explain the impact of delays and follow up with action owners.
+  
+  
+Experience supporting technology projects in banking or payments is preferred.",,https://sg.indeed.com/cmp/Devopslabs-Private-Ltd.,,,,,,,,,,,,,project manager,2026-12-28 03:41
+in-bd92e7033fa9a697,indeed,https://sg.indeed.com/viewjob?jk=bd92e7033fa9a697,https://www.mycareersfuture.gov.sg/job/a6d7a07747bbf3e44aa95fd286c93e19,Project Manager,CENTRICORE (S) PTE. LTD.,"MacPherson, S00, Singapore",2026-12-27,fulltime,direct_data,monthly,4500.0,5500.0,SGD,False,,,,,"**About the role:**  
+We are seeking a highly motivated Project Manager to join our dynamic team at Centricore (S) Pte. Ltd. As an IT Project Manager, you will be required to effectively communicate with stakeholders, manage project risks, and maintain high levels of quality assurance throughout the project lifecycle.
+  
+  
+**Key Responsibilities:**  
+1. Manage IT projects from initiation to closure, ensuring adherence to budget, schedule, and quality standards.
+  
+  
+2. Develop and maintain project plans, including resource allocation, timelines, and deliverables.
+  
+  
+3. Communicate effectively with stakeholders to provide project updates and address any concerns.
+  
+  
+4. Conduct risk assessments and implement mitigation strategies to minimize project risks.
+  
+  
+5. Ensure quality assurance processes are in place to meet project requirements.
+  
+  
+6. Collaborate with cross-functional teams to achieve project objectives.
+  
+  
+**Required Skills and Qualifications:**  
+1. Bachelor's degree in Information Technology, Computer Science, or related field.
+  
+  
+2. Strong budget management skills to ensure projects stay within financial constraints.
+  
+  
+3. Excellent communication skills to interact with stakeholders, team members, and vendors.
+  
+  
+4. Effective time management abilities to prioritize tasks and meet project deadlines.
+  
+  
+5. Knowledge of quality assurance principles and practices to deliver high-quality projects.
+  
+  
+6. Ability to identify and manage project risks effectively.
+  
+  
+7. Experience in stakeholder management to build and maintain positive relationships.
+  
+  
+We are an innovative one-stop solution provider specializing in Commercial Clouds Solutions, provision of Digital IT Infrastructure / Services, Customized Software Solutions, Gantry / Visitor Management Solutions, Customized Security Solutions and Media Management Solutions.",,https://sg.indeed.com/cmp/Centricore-(s)-Pte.-Ltd.,,,,,,,,,,,,,project manager,2026-12-28 03:41
+in-af4a3fd61900c6f4,indeed,https://sg.indeed.com/viewjob?jk=af4a3fd61900c6f4,https://www.mycareersfuture.gov.sg/job/2f5a16063831e72321e7b804866e2356,"Interior Designer (Sales, Project Management)",EDEN ATELIER PTE. LTD.,"Singapore, S00, Singapore",2026-12-27,fulltime,direct_data,monthly,5000.0,15000.0,SGD,False,,,,,"EDEN ATELIER
+  
+  
+The Art of Sanctuary.
+  
+  
+Interior Design Consultant
+  
+  
+Build a career with purpose. Design a future without limits.
+  
+  
+Singapore | Full-Time
+  
+  
+Attractive Remuneration • Uncapped Commission • Career Development
+  
+  
+At Eden Atelier, we believe meaningful spaces begin with exceptional people.
+  
+  
+Rooted in integrity, craftsmanship and thoughtful design, we are building a team of ambitious individuals who share our passion for transforming spaces and elevating everyday living.
+  
+  
+Whether you are an aspiring designer, an experienced sales professional or someone seeking a meaningful career transition, we offer an environment where creativity meets opportunity, ambition meets mentorship, and individual potential is cultivated into professional excellence.
+  
+  
+Why Eden Atelier?
+  
+  
+01. Learn with Purpose
+  
+  
+Comprehensive Training & Mentorship
+  
+  
+Develop your capabilities through structured training and dedicated mentorship from experienced industry professionals.
+  
+  
+Interior design fundamentals and space planning.
+  
+  
+Material knowledge and design conceptualisation.
+  
+  
+Client consultation and presentation skills.
+  
+  
+Sales strategies and negotiation.
+  
+  
+Project management and site execution.
+  
+  
+Continuous personal and professional development.
+  
+  
+No prior interior design experience is required. We value the right attitude, commitment and willingness to learn.
+  
+  
+02. Reward Your Ambition
+  
+  
+Attractive Remuneration & Earning Potential
+  
+  
+We believe exceptional performance deserves meaningful recognition.
+  
+  
+Attractive basic salary and commission options.
+  
+  
+Full commission scheme for performance-driven individuals.
+  
+  
+Uncapped commission potential.
+  
+  
+Monthly and annual performance bonuses for eligible achievers.
+  
+  
+Your growth is determined by your capabilities, dedication and performance.
+  
   
+03. Focus on What You Do Best
   
-**Requirements:**  
-Bachelor's degree in Computer Science, Information Technology, Engineering or a related discipline.
   
+Structured Marketing & Lead Support
   
-Minimum 5 years of software testing or quality assurance experience, including at least 2 years in a Test Lead or Test Manager capacity.
   
+Build your client portfolio with the support of our marketing and lead-generation initiatives.
   
-Proven experience managing end-to-end testing activities across medium to large-scale IT projects.
   
+Minimum of 30 quality leads per month.
   
-Strong hands-on experience in manual testing, functional testing, SIT, UAT, regression testing, integration testing and defect management.
   
+Marketing campaigns and brand-building support.
   
-Experience leading testing teams and managing multiple concurrent projects.
   
+Opportunities to participate in exhibitions and exclusive design events.
   
-Strong understanding of SDLC, STLC, Agile, Waterfall and hybrid delivery methodologies.
   
+04. Grow Beyond Your Role
   
-Experience developing test strategies, test plans, test cases and Requirements Traceability Matrices (RTM).
   
+Career Progression & Leadership Opportunities
   
-Proficiency in test management and defect tracking tools such as Jira, Zephyr, Azure DevOps or HP ALM.
   
+We do not simply develop designers. We develop future leaders.
   
-Experience in API testing, SQL queries and database validation.
   
+Structured career development roadmap.
   
-Familiarity with test automation tools such as Playwright, Selenium or Tricentis Tosca.
   
+Performance-based career advancement.
   
-Strong leadership, resource planning, analytical and problem-solving skills.
   
+Opportunities to manage projects independently.
   
-Excellent communication and stakeholder management skills.
   
+Leadership development and team-building opportunities.
   
-Preferred Qualifications
   
+Mentorship towards greater professional and business responsibilities.
   
-ISTQB Advanced Level Test Management certification or equivalent.
   
+05. Celebrate Excellence
   
-Experience with enterprise applications and complex system integrations.
   
+Incentives & Recognition
   
-Experience working within established IT governance, audit or regulatory environments.
   
+We recognise individuals who consistently pursue excellence and contribute to our collective growth.
   
-Exposure to performance testing, AI-assisted testing and continuous testing practices.
   
+All-expenses-paid overseas incentive trips for qualifying achievers.
   
-Experience working within a Test Centre of Excellence (TCoE) or centralised quality assurance functions.
   
+Opportunities to attend design exhibitions, networking events and industry award ceremonies.
   
-This is a 1 year contract to start, renewable and convertible to permanent.",,https://sg.indeed.com/cmp/The-Edge-Contracting-Services-Pte.-Ltd.,,,,,,,,,,,,,IT service manager,2026-12-27 03:08
-in-ecc2c192439e59ea,indeed,https://sg.indeed.com/viewjob?jk=ecc2c192439e59ea,https://www.mycareersfuture.gov.sg/job/519698b9aa25739fd61aa4e69bb5f6a1,MARKETING MANAGER,SINGJOB INTERNATIONAL PTE. LTD.,"Toa Payoh, S00, Singapore",2026-12-26,fulltime,direct_data,monthly,3990.0,7800.0,SGD,False,,,,singjob@outlook.com,"1. Singapore citizens or Singapore PR will be given priority.
   
+Team experiences, milestone celebrations and performance recognition.
   
-2. Preference will be given to those with work experience in MARKETING MANAGER related positions or related industries.
   
+06. Belong to Something Meaningful
   
-3. Acceptance of a six-day workweek with overtime, and responsibilities including business trips, market visits, or site work.Need to work in rotating shifts between day and night.
   
+Culture & Collaboration
   
-4. Experience in relevant job positions in Singapore is preferred; due to market demand.
   
+Our culture is built upon integrity, accountability, mutual respect and continuous improvement.
   
-5. Salary range between3990-7800 SGD
   
+Collaborative and supportive working environment.
   
-6.Interested applicant please email your resume at singjob@outlook.com or contact us at +65 86969408.
   
+Flexible working arrangements, subject to client and project commitments.
   
-Singjob International Pte Ltd | Rainobw Deng | R1871429 | EA License No. 18C9193
   
+Accessible management and open communication.
   
-SINGJOB INTERNATIONAL PTE. LTD. is a local agency company in Singapore with a comprehensive agent license. Our company agent license number is 18C9193. Our company's main business is engaged in the recruitment, allocation, work permit application, etc. of foreign workers, and it can also be a local Singaporean Introduce work, professionally provide employers with manpower data intermediary business. The company's service tenet is to do every service job professionally and honestly.
   
+Opportunities to express your ideas and develop your individuality.
   
-Now the company is expanding its business operations and adding an overseas study agency service project department. Now it is mainly adding positions related to labor agencies and study abroad immigration agency service consulting project teams. The company has set up a branch office near Jinsha CBD, and the new employees will work in the city center office. Welcome to join us. Thanks for attention。",,https://sg.indeed.com/cmp/Singjob-International-Pte.-Ltd.,,,,,,,,,,,,,IT service manager,2026-12-27 03:08
+  
+A team that values both personal and professional growth.
+  
+  
+Your Role
+  
+  
+As an Interior Design Consultant, you will guide homeowners through their design and renovation journey, from the initial conversation to the completion of their personal sanctuary.
+  
+  
+Design Consultation & Client Advisory
+  
+  
+Understand clients' lifestyles, aspirations, budgets and spatial requirements.
+  
+  
+Develop personalised interior design concepts and space-planning solutions.
+  
+  
+Recommend suitable materials, finishes and design elements.
+  
+  
+Present design proposals and detailed renovation quotations.
+  
+  
+Build meaningful client relationships and secure projects through professional consultation.
+  
+  
+Project Coordination & Management
+  
+  
+Manage assigned renovation projects from conceptualisation to completion.
+  
+  
+Coordinate with contractors, suppliers and relevant stakeholders.
+  
+  
+Monitor project schedules, budgets and workmanship.
+  
+  
+Maintain transparent communication and regular progress updates.
+  
+  
+Resolve project challenges with professionalism and accountability.
+  
+  
+Site Supervision & Craftsmanship
+  
+  
+Conduct regular site inspections.
+  
+  
+Ensure design execution aligns with approved drawings and specifications.
+  
+  
+Monitor workmanship and finishing quality.
+  
+  
+Coordinate rectification works where necessary.
+  
+  
+Facilitate project handover and ensure client satisfaction.
+  
+  
+Professional & Business Development
+  
+  
+Continuously develop your design knowledge and industry expertise.
+  
+  
+Work towards individual sales and performance objectives.
+  
+  
+Participate in training, design discussions and team development initiatives.
+  
+  
+Uphold Eden Atelier's brand values and professional standards.
+  
+  
+Who We Are Looking For
+  
+  
+We value character as much as capability.
+  
+  
+**You may be the right fit if you are:**  
+Ambitious, self-motivated and eager to learn.
+  
+  
+Passionate about interior design, architecture or meaningful living spaces.
+  
+  
+Confident in communication and relationship-building.
+  
+  
+Responsible, organised and attentive to detail.
+  
+  
+Comfortable working in a performance-driven environment.
+  
+  
+Receptive to constructive feedback and continuous improvement.
+  
+  
+Committed to integrity and professional excellence.
+  
+  
+Aspiring towards a long-term career with leadership opportunities.
+  
+  
+Fresh graduates, career switchers and experienced professionals are welcome to apply.
+  
+  
+Your Future Begins Here
+  
+  
+A career at Eden Atelier is more than an opportunity to design beautiful homes.
+  
+  
+It is an opportunity to develop your craft, discover your potential, build meaningful relationships and shape a future of your own.
+  
+  
+Designed with intention. Developed with purpose.
+  
+  
+Join Eden Atelier.
+  
+  
+The Art of Sanctuary.
+  
+  
+Applications are now open.
+  
+  
+Only shortlisted candidates will be contacted for an interview.",,,,,,,,,,,,,,,project manager,2026-12-28 03:41
+in-79ffa0c041a8cd80,indeed,https://malaysia.indeed.com/viewjob?jk=79ffa0c041a8cd80,,Duty Engineer (Audio Visual),Holiday Inn & Suites Penang Prai,"Bukit Mertajam, M07, Malaysia",2026-12-27,,direct_data,monthly,3600.0,,MYR,False,,,,,"**What is the job?​**
+
+Ensures the smooth operation, maintenance and troubleshooting of all Audio Visual (AV) equipment and systems throughout the hotel, including meeting rooms, function areas, guest rooms and public areas. Provides technical support for hotel events and daily operations in accordance with IHG standards to ensure operational efficiency, equipment reliability and guest satisfaction.​​
+
+**Your day to day​**
+
+People​
+
+* Ensures all Audio Visual equipment is properly maintained and ready for daily hotel operations and scheduled events.​
+* Coordinates and assigns AV-related tasks to technicians or relevant team members based on operational priorities.​
+* Conducts shift briefings to communicate upcoming events, operational requirements and outstanding maintenance issues.​
+* Works closely with the Events, Banquet, IT and other hotel departments to ensure smooth AV operations.​
+* Provides technical guidance and support to colleagues on the proper operation of AV equipment.​
+
+​
+
+Financial​
+
+* Monitors the usage and condition of AV equipment to minimise unnecessary repair and replacement costs.​
+* Assists in reviewing quotations, technical specifications and capital expenditure authorization (CEA) requests for AV equipment.​
+* Supports the control of departmental expenses through proper maintenance and efficient utilisation of AV resources.​
+* Monitors inventory and ensures proper handling, storage and accountability of AV equipment. and responsibilities as assigned by the supervisor or management.​
+
+Guest Experience​
+
+* Provides technical support for meetings, conferences, weddings, banquets and other hotel events.​
+* Ensures all AV equipment, including microphones, speakers, projectors, LED screens, televisions and sound systems, is tested and functioning properly before events.​
+* Responds promptly to guest complaints and technical issues relating to AV equipment.​
+* Performs troubleshooting and minor repairs to AV systems in guest rooms, meeting rooms and public areas.​
+* Coordinates with event organisers and hotel departments to understand and fulfil their AV requirements.​
+* Conducts pre-event equipment checks and provides on-site technical support to ensure uninterrupted event operations.​
+
+​
+
+Responsible Business​
+
+* Ensures AV equipment is switched off when not in use to minimise electricity consumption.​
+* Promotes energy-efficient practices through the proper operation and maintenance of AV systems.​
+* Ensures proper disposal and recycling of obsolete electronic equipment in accordance with hotel procedures.​
+* Supports initiatives to reduce operational waste and improve the efficiency of AV resources.​
+
+​
+
+Accountability​
+
+* Maintains and monitors all hotel Audio Visual equipment, systems and related accessories.​
+* Ensures all AV equipment is maintained in good working condition and complies with hotel safety standards.​
+* Maintains proper records of equipment maintenance, repairs, inventory and technical issues.​
+* Conducts routine inspections and preventive maintenance of AV equipment.​
+* Ensures all AV-related work is carried out in accordance with hotel policies, procedures and IHG standards.​
+* Reports major technical faults, equipment damage and safety concerns to the Chief Engineer or Engineering Manager.​
+* Performs other duties and responsibilities as assigned by the supervisor or management.​
+
+Pay: From RM3,600.00 per month
+
+Benefits:
+
+* Additional leave
+* Dental insurance
+* Free parking
+* Health insurance
+* Meal provided
+* Opportunities for promotion
+* Professional development
+* Vision insurance
+
+Work Location: In person",,https://malaysia.indeed.com/cmp/Holiday-Inn-&-Suites-Penang-Prai,,,,,,,,,,,,,site reliability engineer,2026-12-28 03:41
+in-5cf82f12930efb5b,indeed,https://malaysia.indeed.com/viewjob?jk=5cf82f12930efb5b,,IT Executive,Armstrong,"Bukit Mertajam, M07, Malaysia",2026-12-28,fulltime,direct_data,monthly,1900.0,4000.0,MYR,False,,,,,"Key Responsibilities1. IT Service Delivery & User Experience (30%)
+
+* Act as the primary point of contact for day-to-day IT support, ensuring smooth technology operations for employees across office and manufacturing functions.
+* Diagnose and resolve hardware, software, and connectivity issues involving computers, Microsoft 365 applications, printing devices, and workplace technology.
+* Oversee the complete lifecycle of employee computing devices, from initial setup and deployment to maintenance, replacement, and secure decommissioning.
+* Facilitate IT arrangements for new hires, employee movements, and departures, ensuring appropriate equipment allocation and system accessibility.
+* Manage technical support requests, monitor outstanding issues, and coordinate timely resolution in accordance with service expectations.
+* Work closely with internal teams and external service providers to address recurring technical problems and improve overall IT support efficiency.
+* Develop user guides, troubleshooting references, and standardized support procedures to encourage consistent service delivery.
+
+2. Technology Infrastructure & Connectivity (20%)
+
+* Ensure the stability and availability of on-site IT infrastructure, including servers, virtualization platforms, network equipment, and supporting facilities.
+* Perform routine infrastructure health checks, preventive maintenance, and troubleshooting to minimize unexpected system interruptions.
+* Support network connectivity across office and production environments, including wired connections, wireless networks, and internet services.
+* Collaborate with regional or Group IT teams on network configuration, firewall administration, and infrastructure changes.
+* Coordinate data backup activities, verify backup completion, and participate in recovery testing to strengthen business continuity readiness.
+* Maintain operational oversight of site surveillance systems, including CCTV equipment, storage availability, and authorized access to recordings.
+* Plan infrastructure maintenance and technical interventions around manufacturing schedules to minimize operational downtime.
+
+3. Enterprise Systems & Application Support (15%)
+
+* Provide operational IT assistance for enterprise applications supporting manufacturing, engineering, planning, and business reporting.
+* Troubleshoot common issues relating to ERP systems, including Infor SyteLine, such as application access, workstation connectivity, and printing functionality.
+* Support the installation, configuration, and maintenance of engineering design software, including AutoCAD, ProgeCAD, and CATIA V5.
+* Assist users with manufacturing and business intelligence platforms such as AXtrace, EQS, IBM Planning Analytics, and Power BI.
+* Coordinate application deployments, software updates, and licensing requirements with business stakeholders and Group IT.
+* Liaise with application owners and external vendors to resolve technical issues requiring specialized expertise.
+
+4. Cybersecurity & IT Governance (15%)
+
+* Support the implementation and ongoing monitoring of cybersecurity controls to safeguard company systems, information, and technology assets.
+* Maintain endpoint security standards through antivirus management, Microsoft Defender for Endpoint, Microsoft Intune, and related
+
+Pay: RM1,900.00 - RM4,000.00 per month
+
+Benefits:
+
+* Free parking
+* Professional development
+
+Work Location: In person",Industrial Manufacturing,https://malaysia.indeed.com/cmp/Armstrong,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/345a8c27bce7a06dcd3b37e5e0a9ac9d,http://www.armstrong.com,"Butler, PA","501 to 1,000",$100M to $500M (USD),,,,3.5,147,,,infrastructure,2026-12-28 03:41
+in-596744868bcd5455,indeed,https://malaysia.indeed.com/viewjob?jk=596744868bcd5455,https://cw.wd1.myworkdayjobs.com/External/job/Client-Site---MYS---Pulau-Pinang---Penang---GBS-By-The-Sea/Shift-Lead--Penang-_R348749-1,Shift Lead (Penang),Cushman & Wakefield,"Bayan Lepas, M07, Malaysia",2026-12-28,fulltime,,,,,,False,,,,,"**Job Title**
+
+Shift Lead (Penang)
+
+**Job Description Summary**
+
+The Shift Lead leads the assigned facilities shift and maintains safe and stable data centre operations until formal handover to the incoming Shift Lead. The role coordinates Shift Engineers, inspections, BMS monitoring, maintenance, vendor escorts, access control, incidents, emergency response, operational records, customer requests, and escalation. The ideal candidate combines hands-on M&E and BMS knowledge with practical team leadership. The role requires accurate reporting, strong procedure discipline, and the ability to coordinate troubleshooting and recovery under time-critical conditions.
+
+**Job Description**
+
+**About the role:**
+
+* Shift Team Leadership: Allocate manpower for inspections, BMS duties, vendor escorts, maintenance, and customer requirements; maintain adequate coverage and operational discipline.
+* Handover and Records: Review handover information with the incoming shift and ensure alarms, isolations, works, defects, and follow-up actions are clearly communicated; complete, synchronise, print, and archive required logs and records.
+* Inspections and Monitoring: Ensure all scheduled rounds and daily inspection records are completed; maintain continuous BMS monitoring and physical verification of data halls, critical M&E rooms, and plant areas.
+* Environmental and Cooling Performance: Monitor temperature, humidity, chilled-water supply temperature, condenser-water pumps, cooling towers, chillers, and duty/standby configurations; escalate abnormal conditions immediately.
+* PPM and Critical Work Coordination: Ensure maintenance is completed safely and on time under approved MOP, SOP, PTW, and risk controls; verify work quality, access, vendor compliance, and return-to-normal condition.
+* Alarm and Incident Response: Ensure alarms are promptly acknowledged and verified; direct Shift Engineers during troubleshooting, isolation, recovery, and stabilisation; provide continuous updates through approved channels and contact standby support as required.
+* Incident and Defect Control: Prepare initial incident chronology, impact, and recovery information; maintain event logs from detection to closure; update problem, defect, and Check & Confirm records with clear owners and actions.
+* Access and Safety Enforcement: Prevent unauthorised entry, ensure restricted-area doors are controlled, stop unsafe or unauthorised work, and enforce PPE, PTW, MOP, risk assessment, and site safety requirements.
+* Customer and Management Support: Acknowledge and coordinate Service Desk, customer, and vendor requests within SLA; escalate unresolved risks, defects, repeated alarms, and manpower concerns to the Facilities Supervisor.
+* Team Capability Development: Provide technical guidance and coaching, support EOP drills and documentation, and assist the Facilities Supervisor with reporting, incident review, maintenance coordination, and competency development.
+
+**About You:**
+
+* 3+ years of experience in data centre, critical facilities, building services, or mission-critical M&E operations.
+* Relevant diploma, trade, or technical qualification in Electrical, Mechanical, Building Services, Facilities Engineering, or a related discipline.
+* Experience with BMS monitoring, routine inspections, PPM, vendor escorts, and operational records is preferred.
+* Relevant safety, electrical, mechanical, data centre, or emergency response certifications are advantageous.
+* Hands-on knowledge of critical M&E infrastructure, BMS monitoring, environmental control, and cooling plant operation.
+* Able to lead a shift team, allocate manpower, and coordinate contractors, vendors, and customer requirements.
+* Strong alarm response, troubleshooting, incident coordination, escalation, and emergency response skills.
+* Working knowledge of MOP, SOP, EOP, PPM, PTW, risk assessment, access control, and operational records.
+* Strong shift handover, electronic log, event chronology, and incident reporting capability.
+* Clear communication, coaching, prioritisation, and decision-making under operational pressure.
+* Able to work shifts, support emergency activities, and comply with site access, safety, and operational procedures.
+
+  
+INCO: “Cushman & Wakefield”",,https://malaysia.indeed.com/cmp/Cushman-&-Wakefield,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/7342df1d11748abb418abbac5449be07,http://www.cushmanwakefield.com/,,"10,000+",$5B to $10B (USD),"Cushman & Wakefield is a global leader in commercial real estate services, helping clients transform the way people work, shop, and live.",,,3.6,2376,,,infrastructure,2026-12-28 03:41
+in-d997b61ea68a37b1,indeed,https://sg.indeed.com/viewjob?jk=d997b61ea68a37b1,,Linux Administrator,MindMap,Singapore,2026-12-28,,direct_data,monthly,1000.0,5000.0,SGD,False,,,,,"**Mandatory Technical Skills**
+
+* Strong hands-on experience in Linux System Administration (RHEL / Oracle Linux / CentOS / Ubuntu).
+* Practical experience in Linux OS patching, kernel upgrades and package management.
+* Hands-on experience in CIS Benchmark implementation and Linux security hardening.
+* Experience in vulnerability assessment remediation and security compliance.
+* Good knowledge of Linux services, systemd, SSH, sudo, file permissions, LVM and file systems.
+* Basic Bash / Shell scripting and troubleshooting skills.
+* Experience working in production infrastructure environments.
+
+Pay: $1,000.00 - $5,000.00 per month
+
+Location:
+
+* Singapore (Preferred)
+
+Work Location: In person",,https://sg.indeed.com/cmp/Mindmap-2,,,,,,,,,,,,,infrastructure,2026-12-28 03:41
+in-42148c03c817199f,indeed,https://sg.indeed.com/viewjob?jk=42148c03c817199f,,Penetration Tester & Security Researcher,Planet Nine,"Singapore, S00, Singapore",2026-12-27,fulltime,direct_data,monthly,4000.0,12000.0,SGD,False,,,,,"**We are looking for a Mid-to-Senior Penetration Tester & Security Researcher to join our team in Singapore.**
+
+At BNF SG, we work on complex security challenges where going beyond standard testing methodologies is essential. Our engagements are typically grey-box or white-box, often with access to source code, and we expect our researchers to dig deep and uncover vulnerabilities others may miss.
+
+Our work spans web applications, infrastructure and networks, cloud and Kubernetes environments, AI systems, mobile applications, and source code. For us, penetration testing is not just about running tools - it’s about understanding how systems work, challenging assumptions, and conducting real security research.
+
+You’ll report to the Team Lead and work alongside a small team of security researchers in an international, collaborative, and highly technical environment. You’ll work independently on complex problems and together with the team on live client engagements.
+
+We’re looking for someone curious and hungry to learn - someone who goes deep without being told to, would rather understand the system than simply run the tool, and genuinely enjoys security research.
+
+**Responsibilities**
+
+* Conduct penetration testing and security research across web applications, infrastructure and networks, cloud and Kubernetes environments, AI systems, mobile applications, and source code.
+* Take ownership of security reporting. We use AI tools to accelerate drafting, but you are accountable for the final output - including technical accuracy, root-cause analysis, and real-world business impact.
+* Present vulnerabilities, findings, and recommendations clearly to clients and their technical teams.
+* Build internal security tools, methodologies, automation, and agentic workflows that enable the team to work faster and go deeper.
+* Contribute to red team and adversary emulation engagements.
+* Independently investigate unfamiliar technologies, attack surfaces, and complex technical problems.
+
+**Requirements**
+
+**Must Have**
+
+* 3+ years of hands-on experience in penetration testing and/or security research - **mandatory**.
+* OSCP or CREST CRT certification - **mandatory**.
+* Currently based in Singapore with valid work authorization - **mandatory**.
+* **Deep expertise in at least two of the following areas:**
+
+1. Web application penetration testing.
+
+2. Infrastructure and network penetration testing, including Active
+
+Directory, with real fluency in Windows and Linux internals, the
+
+protocols underneath, and privilege escalation.
+
+3. Manual source code review and vulnerability research.
+
+* Strong research mindset, technical curiosity, and the ability to independently investigate unfamiliar technologies and attack surfaces.
+* Hands-on experience using AI tools to support security testing, research, automation, or tool development, with a strong interest in exploring new AI-driven security workflows.
+* Ability to work independently on deep technical problems and collaboratively on live client engagements.
+* Excellent written and verbal English communication skills.
+* Availability to work in a hybrid model in Singapore, including regular work at client sites.
+
+**Nice to Have**
+
+* Existing CAT1 or CAT2A security clearance.
+* Proficiency in Python or Node.js.
+* CREST CCT APP or CCT INF, or Offensive Security certifications beyond OSCP, such as OSWE, OSEP, or OSED.
+* Security research publications, strong CTF performance, or a demonstrated bug bounty track record.
+* Experience with mobile application penetration testing across Android and iOS, as well as thick-client testing.
+* Cloud penetration testing experience across AWS, Azure, or GCP, including containers and Kubernetes.
+* Red team experience, including reconnaissance, adversary emulation, and stealth techniques.
+* AI security expertise, including prompt injection and indirect prompt injection, jailbreaks, RAG and agent security, and the OWASP Top 10 for LLM Applications.
+* Degree in Computer Science, Information Security, Engineering, or a related discipline — or equivalent practical experience.
+
+Pay: $4,000.00 - $12,000.00 per month
+
+Work Location: In person",,,,,,,,,,,,,,,infrastructure,2026-12-28 03:41
+in-eb9e61374165c952,indeed,https://sg.indeed.com/viewjob?jk=eb9e61374165c952,https://www.mycareersfuture.gov.sg/job/003c1a42414cbb5f6e3fd0a8152d6be0,Ontology and Knowledge-Graph Engineer,SIGMAWAVE AI PTE. LTD.,"Jurong Island, S00, Singapore",2026-12-27,fulltime,direct_data,monthly,3000.0,7500.0,SGD,False,,,,hr@sigmawave.ai,"Company Overview
+  
+  
+Sigmawave AI builds synthetic and real-world visual data to train computer vision models, and delivers end-to-end computer vision projects. ACCEL AI is our product: Perceive sees what is happening, Alert acts now, and DIP (Decision Intelligence Platform) understands why it happened and what to change.
+  
+  
+Job Description
+  
+  
+We are seeking an Ontology and Knowledge-Graph Engineer to design and own the shared vocabulary and knowledge graph that sit under every part of ACCEL: one ID for every real thing (a person, a camera, a lift, a station), clear meanings for every word we use, and rules that keep bad facts out. You own the context layer: the shared meaning that our decision-intelligence features reason over. This is the most foundational seat in DIP.
+  
+  
+You will work closely with data engineering, AI engineering and the product team (design and product management), and you will agree words with the customer’s operations staff, not just with engineers.
+  
+  
+Responsibilities
+  
+  
+Ontology & Vocabulary
+  
+  
+**Ontology Design:** Design and maintain the ontology: classes, relationships (for example reportsTo, worksUnder, customerOf), domain and range, and rules (RDFS, OWL, SWRL).
+  
+  
+**Action Model:** Own the action model as well as the data model: what the system may recommend, and under which conditions.
+  
+  
+**Living Glossary:** Run vocabulary workshops with operations staff and keep a living glossary (SKOS or similar).
+  
+  
+**Documentation & Versioning:** Document the model so engineers, designers and customers can read it, and version it like code (change requests, tests, rollback).
+  
+  
+Entity Resolution & Knowledge Graph
+  
+  
+**One ID per Real Thing:** Define one ID per real thing and build entity resolution that merges many names and records into it, measured on a hand-labelled test set.
+  
+  
+**Graph Storage & Querying:** Decide how the graph is stored, refreshed and queried, and keep it consistent.
+  
+  
+Validation, Provenance & Evaluation
+  
+  
+**Validation:** Write and maintain SHACL shapes that reject bad data on the way in, and SPARQL checks that test whether a fact is true.
+  
+  
+**Provenance & Policy:** Add provenance (PROV-O) and policy rules (ODRL or equivalent) so every fact can be traced to its source and every access follows the rules.
+  
+  
+**Evaluation First:** Build test sets, regression suites and metrics first, so changes to the ontology can be proven safe before release.
+  
+  
+AI Grounding & Collaboration
+  
+  
+**Ground AI Features:** Make the graph usable by our AI features, so that answers are grounded in facts.
+  
+  
+**Work Across Teams:** Work closely with data engineering, AI engineering and the product team, and agree words with the customer’s operations staff, not just with engineers.
+  
+  
+Required Qualifications
+  
+  
+3+ years modelling real operational data in production (not only academic ontologies), with RDF, OWL, SHACL and SPARQL.
+  
+  
+**Entity Resolution:** Hands-on entity resolution or master-data work across several messy sources.
+  
+  
+**Graph Stores & Pipelines:** Experience with a graph store (for example GraphDB, Neptune, Neo4j, Stardog) and with Python data pipelines.
+  
+  
+**Evaluation Mindset:** You can describe something you built, and how you proved it worked.
+  
+  
+**Modelling Judgement:** Good judgement about when not to model something, or not to use a graph.
+  
+  
+**Clear Communication:** Clear writing and the patience to agree words with non-engineers.
+  
+  
+Nice to have
+  
+  
+**GraphRAG & LLM Grounding:** GraphRAG or LLM grounding on a knowledge graph, or serving a graph or vocabulary to other engineering teams.
+  
+  
+**Virtual Graphs & Event Data:** Virtual graph mapping (for example R2RML) and streaming or event data.
+  
+  
+**Domain Exposure:** Transport, facilities, security or safety operations.
+  
+  
+**Open Source & Community:** Open-source ontology or tooling work, or conference talks.
+  
+  
+**Policy & Audit:** Experience with policy languages and audit trails.
+  
+  
+**Actions & Decision Rules:** Experience modelling actions, workflows or decision rules on top of a data model (for example Palantir Foundry Ontology, or a rules engine).
+  
+  
+What We Offer
+  
+  
+A seat in the Decision Intelligence team, working alongside data engineering and AI engineering.
+  
+  
+**A say in the plan:** the first weeks are about the vocabulary, the one-ID model and the validation gates.
+  
+  
+A small team, direct access to the CTO, and real customer sites to test against.
+  
+  
+Competitive compensation (commensurate with experience).
+  
+  
+Flexible working arrangements (subject to team needs).
+  
+  
+Based in Singapore; remote or contract arrangements may be considered.
+  
+  
+How to Apply
+  
+  
+**Email hr@sigmawave.ai with:**  
+Your CV/resume
+  
+  
+Links to GitHub/portfolio and relevant work (ontologies, SHACL shapes, knowledge-graph or entity-resolution projects)
+  
+  
+A short note describing 1–2 similar systems you’ve built, what you owned end-to-end, and how you proved they worked
+  
+  
+Sigmawave AI Pte. Ltd. is a Singapore-based AI infrastructure company and alumni of the IMDA Pixel Startup Accelerator. We build Terra, a Visual Synthetic Data platform that generates photorealistic, fully annotated training data for AI systems deployed in some of the most demanding environments — defence, homeland security, critical infrastructure, and industrial operations. Our work sits at the intersection of real-time rendering and generative AI, solving a problem most platforms haven't touched: producing the scale and fidelity of training data these industries actually need, without requiring every user to own GPU hardware. We're a small, technically deep team building toward strategic partnerships with major players in the AI and hardware ecosystem.
+  
+  
+Learn more at www.sigmawave.ai.",,https://sg.indeed.com/cmp/Sigmawave-Ai-Pte.-Ltd.,,,,,,,,,,,,,infrastructure,2026-12-28 03:41
+in-b1cccf2ac66609da,indeed,https://sg.indeed.com/viewjob?jk=b1cccf2ac66609da,https://careers.nus.edu.sg/job/Research-Assistant-%28GIS%2C-ES-&-LCA%29-1/35326-en_GB,"Research Assistant (GIS, ES & LCA) 1",National University of Singapore,"Queenstown, S00, Singapore",2026-12-27,,,,,,,False,,,,vincent.gan@nus.edu.sg,"**Job Title:** **Research Assistant (GIS, ES & LCA) 1**
+=======================================================
+
+University-Level Unit: College of Design and Engineering
+
+Faculty/Department-Level Unit: The Built Environment
+
+Employee Category: Research Staff
+
+Location\_ONB: Kent Ridge Campus
+
+Posting Start Date: 27/12/2026
+
+**Job Description**
+-------------------
+
+We are seeking a Research Assistant to work on ecosystem service (ES), geospatial analytics, GIS and map-based tool development.
+
+  
+
+The Research Assistant will focus on developing assessment methods by integrating ecosystem service assessment, life cycle assessment and geospatial analysis, and develop a map-based tool to support decision-making for climate adaptation and resilient coastal infrastructure.
+
+**Job Requirements**
+--------------------
+
+The candidate should have a Bachelor’s degree and background in the following areas:
+
+1. Development of ecosystem service assessment and environmental assessment methods for hard engineering, hybrid, and nature-based coastal protection solutions.
+  
+2. Development of methods to integrate LCA, ecosystem service assessment, and cost-benefit analysis through common spatial temporal frameworks.
+  
+3. Development of GIS-based spatial analysis and decision-support tools for infrastructure and coastal protection measures.
+
+  
+
+Relevant experience in one or more of the following areas would be advantageous: environmental modelling; environmental impact assessment; GIS or spatial data analysis; ability to code and develop map based tools.
+
+Candidates should demonstrate analytical skills, research potential, and the willingness to work across disciplines. The successful candidate will work with other researchers and students at National University of Singapore.
+
+Interested applicants are invited to submit their CV and selected publications, if available, to Assistant Professor Vincent Gan at vincent.gan@nus.edu.sg before 15 September 2026. Shortlisted candidates will be contacted for further discussion.",,https://sg.indeed.com/cmp/National-University-of-Singapore,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/de9349d7434945d15bc81274357d1574,https://www.nus.edu.sg/,Singapore,"10,000+",Decline to state,,,,4.0,474.0,,,infrastructure,2026-12-28 03:41
+in-3f47c37dfeff6bd8,indeed,https://sg.indeed.com/viewjob?jk=3f47c37dfeff6bd8,https://www.mycareersfuture.gov.sg/job/30b84e0f813edfb7cc00f74beaddf4bd,IT Support Assist,XD HEALTH PTE. LTD.,"Serangoon, S00, Singapore",2026-12-27,"parttime, contract",direct_data,monthly,1000.0,1500.0,SGD,False,,,,,"Job Summary
+  
+  
+Reporting to the IT Team Leader, the candidate's responsibility will be providing IT and operations support to all users. The candidate will also help to oversee IT systems and assets, assist with upgrades and fixes, and provide additional business data analysis support as needed. Additionally, the candidate will assist the Team Leader in implementing new AI initiatives to automate processes to improve efficiency and productivity for the company.
+  
+  
+Job Responsibilities
+  
+  
+Troubleshoot hardware and software issues via TeamViewer or in person to resolve employee IT problems promptly
+  
+  
+Support end users onsite and remotely to diagnose and fix IT failures and system errors
+  
+  
+Set up and configure IT equipment for new employees
+  
+  
+Manage user accounts, permissions, and access rights to ensure secure system usage
+  
+  
+Perform server data backup and recovery to protect critical information
+  
+  
+Install antivirus software and renew software subscriptions to maintain cybersecurity
+  
+  
+Educate users and ensure compliance with IT cybersecurity best practices, including password management, to safeguard clinic systems and promote good security practices among employees.
+  
+  
+Maintain IT asset inventory and tagging, and track software subscription expiry dates for compliance
+  
+  
+Manage access to access databases, internet, firewall, CCTV, and Wi-Fi systems as needed to support infrastructure
+  
+  
+Able to work on new assigned ad-hoc IT projects and new initiatives to improve or maintain IT services and infrastructure
+  
+  
+Escalate complex technical issues to senior IT staff for resolution
+  
+  
+Business Data, Reporting &AI
+  
+  
+Assist in extracting, cleaning, structuring and analysing business data from the company's Clinic Assist and Access system.
+  
+  
+Support the development and maintenance of business reports and dashboards.
+  
+  
+Contribute to improving data quality, accuracy and accessibility.
+  
+  
+Identify opportunities to streamline and automate repetitive tasks.
+  
+  
+Explore, test and support the implementation of AI tools to improve business processes, operational efficiency and data-driven insights.
+  
+  
+Collaborate with internal stakeholders to understand their needs and translate them into practical technology and reporting solutions.
+  
+  
+Assist in rolling out new digital tools, automating routine manual workflows, and supporting staff adoption of software and systems.
+  
+  
+Maintain clear documentation for IT procedures, website/app update workflows, and system configurations.
+  
+  
+Any other duties assigned by the Team Leader or Manager
+  
+  
+Preferred competencies and qualifications
+  
+  
+Diploma or Degree in Computer Science, IT Information Systems, or equivalent
+  
+  
+Minimum 2 years of experience administering MS Windows Server Systems, including PC hardware
+  
+  
+Experience with IT support tools & remote troubleshooting is a plus.
+  
+  
+Related professional certifications, especially in cybersecurity and basic programming/scripting, are considered advantageous
+  
+  
+Strong in Business Analytics and problem-solving skills with attention to detail
+  
+  
+Good communication skills to assist users with IT-related issues.
+  
+  
+Ability to maintain professionalism and confidentiality in cybersecurity tasks.
+  
+  
+Familiarity with Excel and/or Power BI.
+  
+  
+Strong interest in data analysis, business systems, automation and emerging AI Technologies.
+  
+  
+Ability to work independently and collaboratively in a fast-paced environment.
+  
+  
+Self-motivated and eager to learn, including willingness to provide on-site and off-site IT support outside office hours for system downtime to support the clinics.
+  
+  
+Availability to commit to a permanent part-time role with flexible working days/hours",,https://sg.indeed.com/cmp/Xd-Health-Pte.-Ltd.,,,,,,,,,,,,,infrastructure,2026-12-28 03:41
+in-241a801bf4dc3dda,indeed,https://sg.indeed.com/viewjob?jk=241a801bf4dc3dda,https://www.mycareersfuture.gov.sg/job/0436654b02752cc58fb6132a5e5abad1,Business Analyst – Wealth Management Advisory & Portfolio Management,Newtone Consulting,"Outram, S00, Singapore",2026-12-27,fulltime,direct_data,monthly,8500.0,12500.0,SGD,False,,,,,"We are looking for an experienced Business Analyst with strong techno-functional expertise in Wealth Management, Investment Advisory and Portfolio Management. You will contribute to the enhancement of advisory and Discretionary Portfolio Management (DPM) platforms, including their integration with digital client channels, core banking systems and order management platforms.
+  
+  
+Scope and Responsibilities
+  
+  
+Gather and analyse business requirements, perform impact assessments and translate business needs into detailed functional and non-functional specifications.
+  
+  
+Manage and refine the product backlog, ensuring requirements are clearly documented and communicated to business stakeholders, development teams and external vendors.
+  
+  
+Support the functional evolution of Investment Advisory, Portfolio Management, client suitability checks, risk engines and order management applications.
+  
+  
+Analyse and define system integrations with core banking, Order and Execution Management Systems, securities reference data and digital client channels.
+  
+  
+Review System Integration Testing (SIT) scenarios, prepare and support User Acceptance Testing (UAT), and escalate project risks and issues.
+  
+  
+Contribute to change management, incident analysis and the definition and implementation of Target Operating Models (TOM).
+  
+  
+Requirements
+  
+  
+6–8 years of experience in Business Analysis within software engineering and IT transformation environments, preferably involving portfolio management or core banking applications.
+  
+  
+Strong functional knowledge of Wealth Management and financial instruments, including equities, funds, bonds and derivatives.
+  
+  
+Good understanding of order management, end-to-end order lifecycle, pre-trade suitability checks, post-trade reporting, investment proposal generation, portfolio modelling and rebalancing, and DPM mandate management.
+  
+  
+Strong functional analysis and documentation skills, with proficiency in Jira and Confluence and experience working with Waterfall and Agile/Scrum methodologies.
+  
+  
+Good understanding of REST API design standards, integration patterns and best practices. REST API development experience would be advantageous.
+  
+  
+Excellent analytical, communication, presentation and stakeholder management skills, with the ability to work across multicultural and distributed teams.
+  
+  
+Knowledge of Temenos Triple'A (AAA), Investment Advisory, risk modelling, portfolio optimisation, Design Thinking and cybersecurity would be advantageous.
+  
+  
+Newtone Consulting
+  
+  
+is an IT recruitment and sourcing specialist, delivering tailored talent solutions since 2013. We partner with organisations to identify, select, and onboard the right IT professionals.
+  
+  
+With deep expertise across the IT landscape, we recruit for a wide range of roles, from functional business analysts to highly specialised technical architects. Our consultants bring strong IT backgrounds and years of recruitment experience, enabling them to understand complex technical requirements and match them with the right talent efficiently and accurately.
+  
+  
+We work with leading multinational clients across banking, technology, fintech, industrial, infrastructure, and retail sectors, supporting their growth and critical digital initiatives through high-quality IT talent.",,https://sg.indeed.com/cmp/Newtone-Consulting,,,,,,,,,,,,,infrastructure,2026-12-28 03:41
+in-40a31c393262bc05,indeed,https://malaysia.indeed.com/viewjob?jk=40a31c393262bc05,https://internationalschools.wd3.myworkdayjobs.com/ISPCareers/job/APS-International-Malaysia-Kuala-Lumpur/Admissions-Executive_JR215005,Admissions Executive,Asia Pacific Schools International,"Kuala Lumpur, M14, Malaysia",2026-12-28,fulltime,,,,,,False,,,,,"**Job Description**
+
+**JOB DESCRIPTION – ADMISSIONS EXECUTIVE**
+
+  
+
+Asia Pacific Schools, in partnership with the International Schools Partnership (iSP), equips students for local and global success by delivering Amazing Learning and cultivating #SkillsForLife. We offer both the international and Malaysian National curricula in the Klang Valley, Malaysia. Asia Pacific International School (APIS) offers the international curriculum (IGCSE) from Preschool through to Secondary whilst Asia Pacific Smart School (APSS) offers the Malaysian National curriculum from Primary 1 to Secondary 5. Both APIS and APSS are rated 5-Stars by the Malaysian Ministry of Education.
+
+  
+
+**Purpose of Role**
+
+  
+
+The Admissions Executive takes ownership of the admissions and enrolment activities to deliver on the student recruitment and overall student number targets. The post holder will support the Admissions Manager and the Campus Principal in all matters relating to student recruitment.
+
+**Key Responsibilities**
+
+**1: Work in a team to meet and exceed student recruitment targets, and support the increase in the student numbers**
+
+* To promptly attend to all enquiries by prospective parents about the School, its’ facilities and programmes, including conducting the necessary follow-ups until the enrolment journey is complete.
+
+• Attend to all admissions enquiries and be responsible for all aspects of the admissions policies and processes, including preparation of offer letters, documenting new student files and supporting with admission assessments; • Execute the admissions strategies and key initiatives related to student enrolment;
+
+* Work closely with the Marketing and Administration teams to maximise the customer experience journey;
+* Work closely with the Marketing and Academic teams to organise, market, attend, and support school events whilst also providing input to collaterals and publications;
+* Support and attend exhibitions and roadshows when necessary, online or otherwise;
+* Participate in recruitment event planning and coordination with all stakeholders, suppliers, contractors etc;
+* Assist to maintain relationship with local agencies to promote ties with the local community.
+
+**2: Ensure admissions and enrolment processes are professionally and systematically adhered to with accurate documentation**
+
+  
+
+* Follow the iSP admissions process and procedure;
+* Provide customer-focused admissions and student recruitment processes to make enrolment as easy as possible and offer problem-solving solutions when necessary;
+* Update student database regularly and track student enquiries, registration, offer and new enrolment figures systematically with the use of systems such as iSAMS, HubSpot or as directed;
+* Provide anecdotal feedback from prospects as well as input into admissions reports so the school can report on admissions processes accurately
+* Support and/or liaise with the visa officer in managing student visa applications and renewals and all related matters promptly and efficiently as and when needed;
+
+**3: Support and collaborate with the retention champion(s) for the school to meet and exceed its retention targets**
+
+  
+
+* Support the Head of Parent Services with required data and anecdotal information to maximise student retention;
+* Work closely with the Finance, IT, Marketing, Academics and Administration teams to support currently enrolled students and ensure retention is maximised.
+
+  
+
+Please note that this Job Description sets out the main duties associated with the stated purpose of the post. It is assumed that other duties of a similar level/nature undertaken within the section are not excluded because they are not itemised. The duties of this post could vary from time to time as a result of new legislation; changes in technology or policy and in that case appropriate training may be given to enable the post holder to undertake this new/varied work.
+
+**ISP Principles**
+
+**Begin with our children and students**. Our children and students are at the heart of what we do. Simply, their success is our success. Wellbeing and safety are both essential for learners and learning. Therefore, we are consistent in identifying potential safeguarding issues and acting and following up on all concerns appropriately.
+
+  
+
+**Treat everyone with care and respect.** We look after one another, embrace similarities and differences and promote the well-being of self and others.
+
+  
+
+**Operate effectively.** We focus relentlessly on the things that are most important and will make the most difference. We apply school policies and procedures and embody the shared ideas of our community.
+
+  
+
+**Learn continuously**. Getting better is what drives us. We positively engage with personal and professional development and school improvement.
+
+**ISP Leadership Competencies**
+
+  
+
+You consistently demonstrate and role-model the iSP Leadership Competencies in all that you do.
+
+  
+
+1. Collaboration. Takes an active part in leading their school or region; is cooperative and a genuine team player, developing positive, supportive relationships with colleagues to solve problems and maximise opportunities.
+
+  
+
+2. Learning & Getting Better. Continually demonstrates personal commitment and passion for learning and getting better using evidence and feedback; supporting others in their continual learning, development and growth.
+
+  
+
+3. Innovation Leadership. Is good at creating an environment where ideas for learning initiatives and services are generated and is able to motivate and inspire others through the process of creation through to completion.
+
+  
+
+4. Outcome driven. Can be counted on to find solutions. Is consistently looking to exceed goals and is focused on KPIs.
+
+  
+
+5. Resilience. Can deal with setbacks and challenges calmly and effectively.
+
+  
+
+6. Community Focus. Is committed to meeting and exceeding the needs and expectations of our students and their families.
+
+7. Integrity & Ethical Management. Has the ability to work ethically and with integrity; helps others feel valued; upholds and models the ISP Vision, Purpose and Principles.
+
+  
+
+8. Leading & Inspiring Others. Supports, encourages and inspires students, colleagues and teams so that they give their best.
+
+9. Understanding People. Is a very good judge of talent, can objectively articulate the strengths and motivations of people inside or outside the organisation.
+
+  
+
+10. Influencing & Communication. Consistently informs, influences and inspires students, parents and colleagues through timely and effective communication.
+
+  
+
+11. Agile. Responds and adapts to changing circumstances; manages and solves problems by providing solutions in a climate of ambiguity.
+
+  
+
+12. Strategic, Commercial & Financial Awareness. Has the ability to apply understanding of the business and industry to improve effectiveness and profitability.
+
+13. Planning & Decision Making. Makes decisions on the best course of action and then plans, organises, prioritises and balances resources to achieve the desired outcome.
+
+  
+
+14. Diversity & Equity. Has the sensitivity, awareness and skill to understand the values, behaviours, attitudes and practices across cultures that supports all children and adults to learn and work effectively.
+
+**ISP Principles**
+
+**Begin with our children and students**. Our children and students are at the heart of what we do. Simply, their success is our success. Wellbeing and safety are both essential for learners and learning. Therefore, we are consistent in identifying potential safeguarding
+
+and Health & Safety issues and acting and following up on all concerns appropriately.
+
+**Treat everyone with care and respect**. We look after one another, embrace similarities and differences and promote the well-being of self and others.
+
+**Operate effectively.** We focus relentlessly on the things that are most important and will make the most difference. We apply school policies and procedures and embody the shared ideas of our community.
+
+**Are financially responsible.** We make financial choices carefully based on the needs of the children, students and our schools.
+
+**Learn continuously.** Getting better is what drives us. We positively engage with personal and professional development and school improvement.
+
+**ISP Commitment to Safeguarding Principles**
+
+ISP is committed to safeguarding and promoting the welfare of children and young people and expects all staff and volunteers to share this commitment. All post holders are subject to appropriate vetting procedures, including an online due diligence search, references and satisfactory Criminal Background Checks or equivalent covering the previous 10 years’ employment history.
+
+**ISP Commitment to Diversity, Equity, Inclusion, and Belonging**
+
+ISP is committed to strengthening our inclusive culture by identifying, hiring, developing, and retaining high-performing teammates regardless of gender, ethnicity, sexual orientation and gender expression, age, disability status, neurodivergence, socio-economic background or other demographic characteristics. Candidates who share our vision and principles and are interested in contributing to the success of ISP through this role are strongly encouraged to apply.",,https://malaysia.indeed.com/cmp/Asia-Pacific-Schools-International,,,,,,,,,,,,,IT service manager,2026-12-28 03:41
+in-2923c8adbed55bb6,indeed,https://malaysia.indeed.com/viewjob?jk=2923c8adbed55bb6,https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/236429,Assistant Safety & Security Manager,Hilton,"M14, Malaysia",2026-12-28,fulltime,,,,,,False,,,,,"**Exceptional Hospitality Starts with You**
+
+Picture yourself brightening someone’s day. When you join our hotels team, that’s exactly what you’ll do every time you come to work! You will oversee the safety and security operations of the hotel, ensuring that all guests, staff, and property are safe and secure. You will develop and implement security policies, conduct risk assessments, and lead the safety team to ensure compliance with local safety regulations and hotel policies. As an **Assistant Safety & Security Manager** , and facilities – you’re spreading the light and warmth of hospitality by delivering memorable experiences that make the stay for every guest.
+
+  
+
+Here’s what you’ll do during a typical day:
+
+* **Leadership & Team Development:** Lead and mentor the safety and security team, manage scheduling, and ensure readiness for emergencies.
+* **Operational Security & Risk Management:** Oversee daily security operations, conduct risk assessments, and implement preventive measures.
+* **Emergency Planning & Response:** Develop and execute emergency protocols; lead incident response and coordinate with emergency services.
+* **Compliance & Safety Audits:** Ensure adherence to local regulations and hotel standards through regular audits and inspections.
+* **Training & Staff Education:** Deliver ongoing safety training and conduct drills to enhance staff preparedness.
+* **Incident Investigation & Reporting:** Investigate incidents, compile reports, and recommend corrective actions.
+* **Collaboration & Stakeholder Communication:** Work closely with internal departments and external agencies to maintain a cohesive safety strategy.
+
+  
+
+At Hilton, our core values define what it takes to succeed here and guide the qualities we look for in every team member:
+
+A passion for spreading the light and warmth of **Hospitality** . Acting with **Integrity** and always doing the right thing. Inspiring others through **Leadership** . A belief that **Teamwork** drives the best outcomes. A sense of **Ownership** and accountability. And a focus on the **Now** , bringing urgency and discipline to every moment, knowing it can make a lasting impact.
+
+In addition, this role requires the following minimum qualifications:
+
+* Proven experience in safety and security management, preferably in hospitality
+* Strong leadership skills with experience managing and training teams
+* In-depth knowledge of safety regulations, emergency planning, and risk mitigation
+* Excellent communication and interpersonal skills
+* Proficiency in English; additional languages are a plus
+* Relevant certifications in safety management, first aid, CPR, and fire safety
+* Flexibility to work nights, weekends, and holidays as needed
+
+  
+
+**Join an Award-Winning Workplace Culture**
+
+At Hilton, we don’t just deliver exceptional experiences for our guests—we build an exceptional workplace for the Team Members who make it all possible. As a global leader in hospitality, we’ve welcomed more than 3 billion guests worldwide, all while staying true to our founding vision: to fill the earth with the light and warmth of hospitality.
+
+Our award-winning culture has earned us repeated recognition on the World’s Best Workplaces list by Great Place to Work and Fortune. With our suite of world-class brands , and a company-wide commitment to providing the best stay for every guest, we’re setting new standards for the future of travel.
+
+Whether you’re starting your career or exploring something new, Hilton supports your journey every step of the way. Come for the job, stay for the career—and help us make every stay a little more magical.
+
+Curious about life at Hilton? Explore our Careers Blog to see why we’re more than a great place to stay—we’re a great place to work.",,https://malaysia.indeed.com/cmp/Hilton,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/67d95ec49ffd4b48a4ff63c575414863,https://jobs.hilton.com,"McLean, VA","10,000+",more than $10B (USD),"The possibilities are endless with a career at Hilton, the #1 Hospitality Company ranked by Great Place to Work. Come for the job, thrive in your career, and enjoy the journey of Making The Stay!",,,4.0,17391.0,,,IT service manager,2026-12-28 03:41
+in-242115090f6575ba,indeed,https://malaysia.indeed.com/viewjob?jk=242115090f6575ba,https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/236288,Assistant Front Office Manager,Hilton,"M14, Malaysia",2026-12-28,fulltime,,,,,,False,,,,,"### **Exceptional Hospitality Starts with You**
+
+Picture yourself creating memorable first impressions and making every guest feel welcome. When you join our Hotels team, that’s exactly what you’ll do every day!
+
+You will oversee the daily operations of the Front Office, including Front Desk, Concierge, Transportation and Telephone Service Centre, ensuring seamless operations and exceptional guest experiences. You will support the Front Office Manager in leading and developing the team, managing guest enquiries and concerns, maintaining service standards and driving operational excellence in line with Hilton brand standards, policies and procedures.
+
+As an **Assistant Front Office Manager** , you’re not just managing daily operations – you’re setting the tone for exceptional hospitality, inspiring your team and creating memorable experiences that keep our guests coming back.
+
+  
+
+Here’s what you’ll do during a typical day:
+
+* **Lead Front Office operations:** Oversee the daily operations of the Front Desk, Concierge, Transportation and Telephone Service Centre, ensuring smooth operations and consistent compliance with Hilton brand standards, policies and procedures.
+* **Deliver exceptional guest experiences:** Maintain a strong presence in the lobby, engage with guests, handle enquiries and complaints, resolve service issues promptly and ensure personalised experiences for VIPs, groups and returning guests.
+* **Drive service excellence:** Monitor departmental standards, guest feedback and team performance, identify areas for improvement and implement action plans to continuously enhance service delivery.
+* **Maximise operational and commercial performance:** Support room revenue and profitability through effective room inventory management, upselling initiatives, cost control, budget monitoring and efficient resource planning.
+* **Inspire and develop the team:** Lead, coach and motivate Front Office team members, oversee recruitment and onboarding, coordinate departmental training and conduct performance reviews to build a skilled and service-driven team.
+* **Coordinate hotel operations:** Work closely with Housekeeping, Reservations, Revenue Management and other departments to ensure effective communication, smooth shift handovers, room readiness and seamless coordination of guest requests, groups and special events.
+* **Ensure operational compliance and efficiency:** Oversee team scheduling, attendance, leave planning, payroll-related matters, inventory control and workplace health and safety practices while ensuring departmental objectives are achieved.
+
+  
+
+**What It Takes to Make the Stay**
+
+At Hilton, our core values define what it takes to succeed here and guide the qualities we look for in every team member:
+
+A passion for spreading the light and warmth of **Hospitality** . Acting with **Integrity** and always doing the right thing. Inspiring others through **Leadership** . A belief that **Teamwork** drives the best outcomes. A sense of **Ownership** and accountability. And a focus on the **Now** , bringing urgency and discipline to every moment, knowing it can make a lasting impact.
+
+In addition, this role requires the following minimum qualifications:
+
+* Proven experience in a front office or guest service management role within the hospitality industry.
+* Strong leadership and team management skills, with the ability to inspire and motivate staff.
+* Excellent communication and interpersonal skills, with a guest-centric approach.
+* Strong problem-solving abilities and attention to detail, with the ability to handle high-pressure situations.
+* Proficiency in hotel property management systems (PMS) and front office operations.
+* Proficiency in English; additional languages are a plus.
+* Ability to work flexible hours, including nights, weekends, and holidays.
+
+  
+
+**Join an Award-Winning Workplace Culture**
+
+At Hilton, we don’t just deliver exceptional experiences for our guests—we build an exceptional workplace for the Team Members who make it all possible. As a global leader in hospitality, we’ve welcomed more than 3 billion guests worldwide, all while staying true to our founding vision: to fill the earth with the light and warmth of hospitality.
+
+Our award-winning culture has earned us repeated recognition on the World’s Best Workplaces list by Great Place to Work and Fortune. With our suite of world-class brands , and a company-wide commitment to providing the best stay for every guest, we’re setting new standards for the future of travel.
+
+Whether you’re starting your career or exploring something new, Hilton supports your journey every step of the way. Come for the job, stay for the career—and help us make every stay a little more magical.
+
+Curious about life at Hilton? Explore our Careers Blog to see why we’re more than a great place to stay—we’re a great place to work.",,https://malaysia.indeed.com/cmp/Hilton,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/67d95ec49ffd4b48a4ff63c575414863,https://jobs.hilton.com,"McLean, VA","10,000+",more than $10B (USD),"The possibilities are endless with a career at Hilton, the #1 Hospitality Company ranked by Great Place to Work. Come for the job, thrive in your career, and enjoy the journey of Making The Stay!",,,4.0,17391.0,,,IT service manager,2026-12-28 03:41
+in-52ff4f7de3d219df,indeed,https://malaysia.indeed.com/viewjob?jk=52ff4f7de3d219df,https://careers.fourseasons.com/us/en/job/REQ10402106,Finance Assistant (Accounts Payable),Four Seasons,"Kuala Lumpur, M14, Malaysia",2026-12-27,fulltime,,,,,,False,,,,,"Job ID: REQ10402106
+
+undefined: Four Seasons Hotel Kuala Lumpur
+
+Location: Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia
+
+widget: Full time
+
+  
+
+**About Four Seasons:**
+
+Four Seasons is powered by our people. We are a collective of individuals who crave to become better, to push ourselves to new heights and to treat each other as we wish to be treated in return. Our team members around the world create amazing experiences for our guests, residents, and partners through a commitment to luxury with genuine heart. We know that the best way to enable our people to deliver these exceptional guest experiences is through a world-class employee experience and company culture.
+  
+  
+At Four Seasons, we believe in recognizing a familiar face, welcoming a new one and treating everyone we meet the way we would want to be treated ourselves. Whether you work with us, stay with us, live with us or discover with us, we believe our purpose is to create impressions that will stay with you for a lifetime. It comes from our belief that life is richer when we truly connect to the people and the world around us.
+
+**About the location:**
+
+Four Seasons Hotel and Residences is part of a 65-storey mixed-use tower that will include 242 Four Seasons Private Residences, 27 serviced apartments, a 209-key Four Seasons Hotel and a six- floor of 250,000 square foot luxury retail podium, collectively known as Four Seasons Place Kuala Lumpur. The Hotel introduces several unique dining outlets to the city, including a Cantonese restaurant, lobby and rooftop pool bars, and an all-day dining restaurant with sweeping views of the Petronas Twin Towers. The Hotel will also offer an executive lounge for business travelers, a serene spa, wellness-focused fitness centre and rooftop infinity pool offering panoramic views of Kuala Lumpur’s endless skyline. Lush landscaping around the rooftop pool and terrace will create an urban oasis, echoing the greenery of the KLCC Park below.
+
+Four Seasons Hotel Kuala Lumpur is looking for top talent to join the team.
+
+**About Four Seasons Hotel Kuala Lumpur**
+
+Four Seasons Hotel and Residences is located in the Golden Triangle neighborhood, Kuala Lumpur’s thriving business and financial district. The Hotel is part of a 65-storey mixed-use tower that will include 242 Four Seasons Private Residences, 27 serviced apartments, a 209-key Four Seasons Hotel and a six- floor of 250,000 square foot luxury retail podium, collectively known as Four Seasons Place Kuala Lumpur.  
+  
+The latest addition to the city’s dramatic skyline and a vibrant hub for both business and leisure travelers, Four Seasons Hotel Kuala Lumpur will be conveniently located in close proximity to the city’s major attractions, including the Petronas Twin Towers and the Kuala Lumpur City Centre (KLCC). Often referred to as a “city within a city,” the KLCC will offer designer shopping, fine dining, and the best of the city’s electric nightlife. The Hotel will also overlook the KLCC Park and be directly connected to the esplanade, allowing guests to take full advantage of the Park’s 50 acres of green space, including lush gardens, fountains, waterfalls, a wading pool, and jogging track.  
+  
+An exciting addition to Kuala Lumpur’s culinary scene, the Hotel will introduce several unique dining outlets to the city, including a Cantonese restaurant, lobby and rooftop pool bars, and an all-day dining restaurant with sweeping views of the Petronas Twin Towers.  
+  
+The Hotel will also offer an executive lounge for business travelers, a serene spa, wellness-focused fitness centre and rooftop infinity pool offering panoramic views of Kuala Lumpur’s endless skyline. Lush landscaping around the rooftop pool and terrace will create an urban oasis, echoing the greenery of the KLCC Park below.  
+  
+Four Seasons Hotel Kuala Lumpur will offer both international and regional travelers an urban complement to the existing Four Seasons Resort in Malaysia, the award-winning Four Seasons Resort Langkawi.
+
+**About Four Seasons**
+
+Founded in 1960, Four Seasons continues to define the future of luxury hospitality with extraordinary imagination, unwavering commitment to the highest standards of quality, and the most genuine and customized service. Currently operating 140 hotels and 60 private residences in major city centers and resort destination in the world, Four Seasons consistently ranks among the world’s best hotels and most prestigious brands in reader polls, traveler reviews and industry awards.
+
+**Finance Assistant (Accounts Payable)**
+
+The Finance Assistant (Accounts Payable) maintains a system of purchase orders, receipts, invoices, and cheque requests in order to promptly and adequately support, document and process for payment all hotel payables. Ensure that all vendors are paid according to the agreed terms and to Four Seasons policies and procedures.
+
+**What You Will Do:**
+
+  
+
+* Maintain alphabetical files by vendor containing complete invoices and backup attached to the cheques for efficient access after payment. All filing is to be kept current.
+* Sound knowledge of generally accepted accounting principles, and Four Seasons Internal Controls, Policies and Procedures as it relates to Accounts Payable.
+* Ensure all payments are made correctly and with the correct authorization (approved PO), evidence of receipt, invoice or delivery slip and Accounts Payable stamp.
+* Process all Accounts Payable invoices and manual cheques through the computer system.
+* Complete wire authorization forms for wire transfer and ensure it is signed by two authorized signatories (from Groups A & B) and ensure all applicable backup supports the transfer.
+* Ensure all standing orders for electronic disbursements are approved in accordance with the normal payment procedures and signed by the cheque signatories.
+* A list of all standing orders for electronic disbursements should be maintained with details of date of payment, payee, amount and description of payment and at the beginning of each month in advance of the standing payment, this list should be routed to the cheque signatories for approval and a copy attached to bank reconciliations.
+* Verify and process Expense Reports and Petty Cash reimbursements ensuring compliance with key controls.
+* Forward all stop payment and void cheques to the Chief Accountant / Assistant Director of Finance for journalizing. Reconcile vendor statements as they are received, with reconciling items, including any correspondence from the vendor clearly indicated and resolve all discrepancies directly with the vendor.
+* Prepare manual cheques as they are required if directed by Director of Finance or Assistant Director of Finance.
+* Run the required reports at month end to close the Accounts Payable cycle.
+* Ensure all goods received and services provided, but not yet invoiced, are properly accrued and expensed and that the outstanding liabilities for other accruals are accurate and agree to all supporting documentation.
+* Prepare journal entry for accrual of invoices received after closing and for goods and services received, but not yet invoiced.
+* Maintain a separate file for purchases of all operating equipment items (china, glass, silver and linen) and capital items under the direction of the Assistant Director of Finance.
+* Assist in the preparation of all Accounts Payable documentation for microfilming on an annual basis if needed.
+* Maintain, and constantly update, an approved vendor listing file.
+* Answer telephones and record messages accurately.
+* File documents and reports include scanning of complete payment documents into shared drive.
+* Prepare General Manager Monthly Expense Report.
+* Verify that all invoices are supported by duly approved purchase orders when required, signed receiving documentation and/or the approval of authorized management personnel.
+* Verify prices, quantities and extensions against purchase order as required, and initial the invoice when verified. Bring any discrepancies to the attention of the Assistant Director of Finance.
+* Understand tax laws as it relates to sales tax, use tax, goods and services tax and year end processing ensuring compliance, submission and payment deadlines are met and ensure that all deductions and exemptions are properly documented.
+* Ensure the correct sales / use tax is either paid to vendor or self-assessed with payment processed on time to local, state, or other tax jurisdiction.
+* Assist in other areas of the accounting office as needed.
+* Perform any additional duties as assigned by the Director of Finance or Assistant Director of Finance.
+
+**What You Bring:**
+
+  
+
+* Diploma or Bachelor's Degree in Accounting, Finance, or a related field.
+* Minimum 1–2 years of Accounts Payable or accounting experience; hospitality experience is an advantage.
+* Knowledge of invoice processing, vendor reconciliations, and payment cycles.
+* Proficient in Microsoft Excel and accounting systems.
+* Strong attention to detail, accuracy, and organizational skills.
+* Ability to manage deadlines and work effectively in a fast-paced environment.
+* Good communication and interpersonal skills.
+* High level of integrity and ability to maintain confidentiality.
+* Excellent reading, writing, and oral proficiency in English language.
+* Must be able to speak, read, and write Bahasa Malaysia.
+* Must have the right to work in Malaysia.
+
+**What We Offer:**
+
+  
+
+* Competitive salary, wages, and a comprehensive benefits package
+* Excellent training and development opportunities
+* Complimentary accommodation at other Four Seasons Hotels and Resorts
+* Complimentary dry cleaning for employee uniforms
+* Complimentary employee meals
+
+**Work Type:** Full Time
+
+**Join Our Team**
+
+Join a team that is built on mutual respect, collaboration, creativity and a commitment to the highest quality of service. Four Seasons Hotel Kuala Lumpur provides guests with a haven of serenity and luxury in a bustling city. Four Seasons provides employees with the same level of care that we expect to be shared with our guests. We have been ranked in FORTUNE Magazine’s 100 Best Companies to work for since 1998.
+
+**What to expect: You will……**
+
+Be a champion of the Golden Rule: Do unto others as you would have them do unto you
+
+Be part of a cohesive team with opportunities to learn, grow and develop
+
+Have the opportunity to engage in diverse and challenging work
+
+Derive a sense of pride in work well done
+
+Be recognized for excellence
+
+**Visa sponsorship is not available for the role. Due to strict work permit regulations, position is applicable to local candidates or candidates with Malaysian Permanent Resident status holder only. Only successful candidates will be contacted.**  
+  
+#LI-WH1",Restaurants Travel And Leisure,https://malaysia.indeed.com/cmp/Four-Seasons,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/fa00736cc097cc28701f374dbc18dc40,http://www.fourseasons.com,"North York, CA","10,000+",$25M to $100M (USD),,,,4.1,2803.0,,,IT service manager,2026-12-28 03:41
+in-ac4038c771b20199,indeed,https://sg.indeed.com/viewjob?jk=ac4038c771b20199,https://www.mycareersfuture.gov.sg/job/b4fe3db3991cbde90f2479aaea1ef276,GENERAL MANAGER (BUSINESS MANAGEMENT),XSCEND RESOURCES GROUP PTE. LTD.,"Singapore, S00, Singapore",2026-12-27,,direct_data,monthly,9000.0,12000.0,SGD,False,,,,,"**Job Description:**  
+
+* Managing and oversee daily operations and ensure compliance to operations standards and procedures.
+* Managing company financial objectives by forecasting requirements, scheduling expenditures.
+* Maintain safety requirements in the company.
+* Handles customers' feedback promptly.
+
+**Job Requirement:**  
+
+* Possess good experience to the above.
+* Good interpersonal and communication skills.
+
+We are
+  
+  
+XSCEND RESOURCES GROUP PTE LTD
+  
+  
+, a Singapore based licensed recruitment firm providing manpower recruitment solutions to all industry sectors. We serve as the vital link between right candidates and right employers with our extensive services and established network.
+  
+  
+As a one-stop staffing solutions provider, we are dedicated and committed to offer the best quality service to satisfy every need of our clients and candidates.
+  
+  
+It is our passion and commitment to match the right people to the right positions and vice versa, to ensure our clients achieve their human resource needs and at the same time allow candidates to secure the right job.
+  
+  
+We strive to provide the best achievable human resource solutions to our clients and challenging career opportunities for our candidates.",,https://sg.indeed.com/cmp/Xscend-Resources-Group-Pte.-Ltd.,,,,,,,,,,,,,IT service manager,2026-12-28 03:41
+in-4fe2a5cacab506cf,indeed,https://sg.indeed.com/viewjob?jk=4fe2a5cacab506cf,https://www.mycareersfuture.gov.sg/job/51e696d181be3739317dd9ffcc701472,Restaurant Manager,XIANG XIANG 1 PTE. LTD.,"Singapore, S00, Singapore",2026-12-27,fulltime,direct_data,monthly,3800.0,6000.0,SGD,False,,,,,"Coordinate daily Front of the House and Back of the House restaurant operations
+  
+  
+Deliver superior service and maximize customer satisfaction.
+  
+  
+Respond efficiently and accurately to customer complaints.
+  
+  
+Lead and train team members to achieve guest satisfaction, operation efficiency and productivity.
+  
+  
+Regularly review product quality and research new vendors
+  
+  
+Organize and supervise shifts.
+  
+  
+manage restaurant P&L to optimize man profit, monitor and control operational costs, cost of goods, labour and other controllable expenses.
+  
+  
+Manage and oversee all storage supplies for the restaurant to ensure smooth operation.
+  
+  
+Appraise staff performance and provide feedback to improve productivity.
+  
+  
+Estimate future needs for goods, kitchen utensils and cleaning products.
+  
+  
+Manage restaurant’s good image and suggest ways to improve it.
+  
+  
+Create detailed reports on weekly, monthly and annual revenues and expenses.
+  
+  
+Promote the brand in the local community through word-of-mouth and restaurant events.
+  
+  
+Recommend ways to reach a broader audience (e.g. discounts and social media ads)
+  
+  
+Train new and current employees on proper customer service practices
+  
+  
+Implement policies and protocols that will maintain future restaurant operations.
+  
+  
+Monitor inventory to ensure that resources are used effectively and minimizing wastage.
+  
+  
+Maintain a high standard of personal hygiene and appearance at all time.
+  
+  
+Ensure compliance to Company Standard Operating Procedure (SOP) as well as the cleanliness and sanitation at work areas. Make sure that the restaurant attains every form of licensing requirement, like liquor licenses, and quickly attend to repairs that have to be made within the restaurant.
+  
+  
+Any other ad hoc duties as assigned by the Company.
+  
+  
+Job Requirement
+  
+  
+Minimum 3 years of working experience in F&B industry.
+  
+  
+Possess good supervisory skills such as accountability, organizing and planning skills.
+  
+  
+Able to control costs & use given resources efficiently and productively.
+  
+  
+Able to train, manage, motivate and inspire your team.
+  
+  
+Good leadership,communication skills and influence.
+  
+  
+Able to work under pressure in a fast paced, dynamic and challenging work environment.
+  
+  
+Able to work split shift, weekends and public holidays.
+  
+  
+Customer oriented, service focus, responsible and positive working attitude.
+  
+  
+Interested applicants please Whatsapp 9137 2746. Thank you",,https://sg.indeed.com/cmp/Xiang-Xiang-1-Pte.-Ltd.,,,,,,,,,,,,,IT service manager,2026-12-28 03:41
+in-a7e5cde69b001742,indeed,https://sg.indeed.com/viewjob?jk=a7e5cde69b001742,https://www.mycareersfuture.gov.sg/job/151febb520aaab704f991cc78fb1c4db,Restaurant Manager,XIANG SIGNATURE PTE. LTD.,"Singapore, S00, Singapore",2026-12-27,fulltime,direct_data,monthly,3800.0,6000.0,SGD,False,,,,,"Job Description
+  
+  
+Coordinate daily Front of the House and Back of the House restaurant operations
+  
+  
+Deliver superior service and maximize customer satisfaction.
+  
+  
+Respond efficiently and accurately to customer complaints.
+  
+  
+Lead and train team members to achieve guest satisfaction, operation efficiency and productivity.
+  
+  
+Regularly review product quality and research new vendors
+  
+  
+Organize and supervise shifts.
+  
+  
+manage restaurant P&L to optimize man profit, monitor and control operational costs, cost of goods, labour and other controllable expenses.
+  
+  
+Manage and oversee all storage supplies for the restaurant to ensure smooth operation.
+  
+  
+Appraise staff performance and provide feedback to improve productivity.
+  
+  
+Estimate future needs for goods, kitchen utensils and cleaning products.
+  
+  
+Manage restaurant’s good image and suggest ways to improve it.
+  
+  
+Create detailed reports on weekly, monthly and annual revenues and expenses.
+  
+  
+Promote the brand in the local community through word-of-mouth and restaurant events.
+  
+  
+Recommend ways to reach a broader audience (e.g. discounts and social media ads)
+  
+  
+Train new and current employees on proper customer service practices
+  
+  
+Implement policies and protocols that will maintain future restaurant operations.
+  
+  
+Monitor inventory to ensure that resources are used effectively and minimizing wastage.
+  
+  
+Maintain a high standard of personal hygiene and appearance at all time.
+  
+  
+Ensure compliance to Company Standard Operating Procedure (SOP) as well as the cleanliness and sanitation at work areas. Make sure that the restaurant attains every form of licensing requirement, like liquor licenses, and quickly attend to repairs that have to be made within the restaurant.
+  
+  
+Any other ad hoc duties as assigned by the Company.
+  
+  
+Job Requirement
+  
+  
+Minimum 3 years of working experience in F&B industry.
+  
+  
+Possess good supervisory skills such as accountability, organizing and planning skills.
+  
+  
+Able to control costs & use given resources efficiently and productively.
+  
+  
+Able to train, manage, motivate and inspire your team.
+  
+  
+Good leadership, communication skills and influence.
+  
+  
+Able to work under pressure in a fast paced, dynamic and challenging work environment.
+  
+  
+Able to work split shift, weekends and public holidays.
+  
+  
+Customer oriented, service focus, responsible and positive working attitude.
+  
+  
+Wah KungFu is a brand of restaurant under Qian Shan Group. It 's main to serve bullfrog and grilled fish.",,https://sg.indeed.com/cmp/Xiang-Signature-Pte.-Ltd.,,,,,,,,,,,,,IT service manager,2026-12-28 03:41
+in-5bc7839121b6dbc4,indeed,https://sg.indeed.com/viewjob?jk=5bc7839121b6dbc4,https://www.mycareersfuture.gov.sg/job/12b586b7446134d9db8640daed8c67cf,Restaurant Manager,QIAN SHAN PTE. LTD.,"Singapore, S00, Singapore",2026-12-27,fulltime,direct_data,monthly,3800.0,6000.0,SGD,False,,,,,"Job Description
+  
+  
+Coordinate daily Front of the House and Back of the House restaurant operations
+  
+  
+Deliver superior service and maximize customer satisfaction.
+  
+  
+Respond efficiently and accurately to customer complaints.
+  
+  
+Lead and train team members to achieve guest satisfaction, operation efficiency and productivity.
+  
+  
+Regularly review product quality and research new vendors
+  
+  
+Organize and supervise shifts.
+  
+  
+manage restaurant P&L to optimize man profit, monitor and control operational costs, cost of goods, labour and other controllable expenses.
+  
+  
+Manage and oversee all storage supplies for the restaurant to ensure smooth operation.
+  
+  
+Appraise staff performance and provide feedback to improve productivity.
+  
+  
+Estimate future needs for goods, kitchen utensils and cleaning products.
+  
+  
+Manage restaurant’s good image and suggest ways to improve it.
+  
+  
+Create detailed reports on weekly, monthly and annual revenues and expenses.
+  
+  
+Promote the brand in the local community through word-of-mouth and restaurant events.
+  
+  
+Recommend ways to reach a broader audience (e.g. discounts and social media ads)
+  
+  
+Train new and current employees on proper customer service practices
+  
+  
+Implement policies and protocols that will maintain future restaurant operations.
+  
+  
+Monitor inventory to ensure that resources are used effectively and minimizing wastage.
+  
+  
+Maintain a high standard of personal hygiene and appearance at all time.
+  
+  
+Ensure compliance to Company Standard Operating Procedure (SOP) as well as the cleanliness and sanitation at work areas. Make sure that the restaurant attains every form of licensing requirement, like liquor licenses, and quickly attend to repairs that have to be made within the restaurant.
+  
+  
+Any other ad hoc duties as assigned by the Company.
+  
+  
+Job Requirement
+  
+  
+Minimum 3 years of working experience in F&B industry.
+  
+  
+Possess good supervisory skills such as accountability, organizing and planning skills.
+  
+  
+Able to control costs & use given resources efficiently and productively.
+  
+  
+Able to train, manage, motivate and inspire your team.
+  
+  
+Good leadership, communication skills and influence.
+  
+  
+Able to work under pressure in a fast paced, dynamic and challenging work environment.
+  
+  
+Able to work split shift, weekends and public holidays.
+  
+  
+Customer oriented, service focus, responsible and positive working attitude.
+  
+  
+Interested application please Whatsapp 9137 2746, Thank you.
+  
+  
+Hippot is a brand under Qian Shan Group. It open at 2021 and serving buffet of hotpot, bbq, drinks etc.",,https://sg.indeed.com/cmp/Qian-Shan-Pte.-Ltd.,,,,,,,,,5.0,1.0,,,IT service manager,2026-12-28 03:41
+in-dc81b1b0a06f2770,indeed,https://sg.indeed.com/viewjob?jk=dc81b1b0a06f2770,https://www.mycareersfuture.gov.sg/job/5d65bd43c06eece44817513b24851954,Sales Advisor @Tuas,AIM RECRUIT CONSULTANCY PTE. LIMITED,"Singapore, S00, Singapore",2026-12-27,,direct_data,monthly,3000.0,4300.0,SGD,False,,,,,"Sales Advisor /Up to $4,300 @Tuas
+  
+  
+Contact point for customers to expand the customer portfolio alongside Branch and BD Managers
+  
+  
+Create offers/orders to collect market data on product pricing, competition & economic conditions etc
+  
+  
+Register and resolve customer complaints with follow-up with quality teams and managers.
+  
+  
+Collaborate with internal teams and other departments to ensure seamless customer service
+  
+  
+Manage customer onboarding journey for first-time orders to deliver a professional experience
+  
+  
+Take ownership of assigned accounts by following up to understand and address customer needs.
+  
+  
+Reach out to and develop customers by convert leads into sales opportunities
+  
+  
+Guide and educate customers on using ecommerce platform to enable effective/autonomous navigation
+  
+  
+Gather information on product pricing, competitor activity, and regional economic trends
+  
+  
+Interested applicants, send in your updated resume by clicking “Apply Now”.
+  
+  
+Lin Weikang
+  
+  
+**EA Personnel No:** R21102570
+  
+  
+**EA License No:** 23C1894
+  
+  
+Why Aim Recruit Consultancy?
+  
+  
+**Introduction:** Aim Recruit Consultancy is a dynamic and forward-thinking recruitment firm dedicated to connecting businesses with top talent and helping professionals find their dream careers. With a commitment to excellence and a deep understanding of the job market, we are your trusted partner in the world of recruitment.
+  
+  
+**Key Highlights:**  
+**Mission:** Our mission is to bridge the gap between exceptional talent and thriving organizations by delivering personalized recruitment solutions that meet the unique needs of our clients and candidates.
+  
+  
+**Expertise:** Our team of experienced recruiters specializes in a wide range of industries, including IT, healthcare, finance, engineering, marketing, and more. We leverage our industry-specific knowledge to find the best-fit candidates for our clients.
+  
+  
+**Client-Centric Approach:** We understand that every business has distinct requirements. That's why we take the time to understand our clients' culture, values, and goals, enabling us to source candidates who not only possess the right skills but also align with the company's vision.
+  
+  
+**Talent Network:** We have a vast network of highly qualified professionals, giving us access to a diverse pool of candidates. Our rigorous screening and evaluation processes ensure that we only present the most suitable candidates to our clients.
+  
+  
+**Technology-Driven Solutions:** We use cutting-edge technology to streamline the recruitment process, making it more efficient and effective. Our database and applicant tracking system help us match candidates with job opportunities rapidly.
+  
+  
+**Proven Success:** Aim Recruit Consultancy (Previously named Aim Recruit) has successfully placed countless candidates in rewarding positions and assisted numerous companies in building high-performing teams. Our track record speaks to our commitment to delivering results.
+  
+  
+**Services:**  
+Executive Search, Permanent/Contract Placement",,https://sg.indeed.com/cmp/Aim-Recruit-Consultancy-Pte.-Limited,,,,,,,,,,,,,IT service manager,2026-12-28 03:41
+in-60d7fb0efd47e6ba,indeed,https://sg.indeed.com/viewjob?jk=60d7fb0efd47e6ba,https://careers.marriott.com/guest-services-bellman-part-time/job/PDX_MI_BDF60371-D354-4F16-8BA8-84FA0CAFAB1E_22328652?utm_medium=jobboard&utm_source=indeed,Guest Services - Bellman (Part Time),Marriott International,"Singapore, S00, Singapore",2026-12-27,parttime,,,,,,False,,,,,"**Additional Information**  
+**Job Number**26167303  
+**Job Category**Rooms & Guest Services Operations  
+**Location**Marina Bay, 7 Raffles Avenue, Singapore 39799, Singapore  
+**Schedule**Part Time  
+**Located Remotely?**N  
+**Position Type** Non-Management  
+
+**POSITION SUMMARY**
+
+Greet and escort guests to rooms. Open doors and assist guests/visitors entering and leaving property. Inform guests of property amenities, services, and hours of operation, and local areas of interest and activities. Identify and explain room features to guests (e.g., use of room key, mini-bar, ice and vending areas, in-room safe, valet laundry services). Transport guest luggage to and from guest rooms and/or designated bell area. Assist with luggage storage and retrieval. Assist guests/visitors in and out of vehicles, including assisting guests with loading/unloading luggage. Supply guests with directions. Arrange transportation (e.g., taxicab, shuttle bus, limousine/sedan service) for guests/visitors, and record advance transportation request as needed. Communicate parking procedures to guests/visitors.
+
+Follow all company policies and procedures, and report accidents, injuries, and unsafe work conditions to manager. Maintain awareness of undesirable persons on property premises. Ensure uniform and personal appearance are clean and professional and maintain confidentiality of proprietary information. Welcome and acknowledge all guests, anticipate and address guests’ service needs, assist individuals with disabilities, and thank guests with genuine appreciation. Speak with others using clear and professional language, and answer telephones using appropriate etiquette. Develop and maintain positive working relationships with others. Comply with quality assurance expectations and standards. Read and visually verify information in a variety of formats (e.g., small print). Move at a speed required to respond to work situations (e.g., run, walk, jog). Stand, sit, or walk for an extended period of time or for an entire work shift. Move, lift, carry, push, pull, and place objects weighing less than or equal to 50 pounds without assistance and objects weighing in excess of 75 pounds with assistance. Move over sloping, uneven, or slippery surfaces as well as up and down stairs and/or service ramps. Reach overhead and below the knees, including bending, twisting, pulling, and stooping. Perform other reasonable job duties as requested by Supervisors.
+
+PREFERRED QUALIFICATIONS
+
+Education: High school diploma or G.E.D. equivalent.
+
+Related Work Experience: No related work experience.
+
+Supervisory Experience: No supervisory experience.
+
+License or Certification: None
+
+*At Marriott International, we are dedicated to being an equal opportunity employer, welcoming all and providing access to opportunity. We actively foster an environment where the unique backgrounds of our associates are valued and celebrated. Our greatest strength lies in the rich blend of culture, talent, and experiences of our associates. We are committed to non-discrimination on any protected basis, including disability, veteran status, or other basis protected by applicable law.*
+
+At more than 100 award-winning properties worldwide, The Ritz-Carlton Ladies and Gentlemen create experiences so exceptional that long after a guest stays with us, the experience stays with them. Attracting the world’s top hospitality professionals who curate lifelong memories, we believe that everyone succeeds when they are empowered to be creative, thoughtful and compassionate.
+
+Every day, we set the standard for rare and special luxury service the world over and pride ourselves on delivering excellence in the care and comfort of our guests.
+
+Your role will be to ensure that the “Gold Standards” of The Ritz-Carlton are delivered graciously and thoughtfully every day. The Gold Standards are the foundation of The Ritz-Carlton and are what guides us each day to be better than the next. It is this foundation and our belief that our culture drives success by which The Ritz Carlton has earned the reputation as a global brand leader in luxury hospitality. As part of our team, you will learn and exemplify the Gold Standards, such as our Employee Promise, Credo and our Service Values. And our promise to you is that we offer the chance to be proud of the work you do and who you work with.
+
+In joining The Ritz-Carlton, you join a portfolio of brands with Marriott International. **Be** where you can do your best work, **begin** your purpose, **belong** to an amazing global team, and **become** the best version of you.",Restaurants Travel And Leisure,https://sg.indeed.com/cmp/Marriott-International,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/35c575587ce04e0f016b7d1b7f3215cf,https://www.marriott.com,"Global Headquarters
+
+7750 Wisconsin Avenue
+Bethesda, MD 20817","10,000+",more than $10B (USD),"With more than 8,300 hotels and 30+ hotel brands worldwide, the career opportunities with Marriott are endless. Experience our story.",,,4.0,26286.0,,,IT service manager,2026-12-28 03:41
+in-fc623d79b121932d,indeed,https://sg.indeed.com/viewjob?jk=fc623d79b121932d,https://www.mycareersfuture.gov.sg/job/218b7a0f19274092c83fbee6b12b5f89,Concierge,CRAIG ROAD PROPERTY HOLDINGS PTE. LTD.,"Outram, S00, Singapore",2026-12-27,fulltime,direct_data,monthly,2300.0,3200.0,SGD,False,,,,,"What do we expect from you?
+  
+  
+Under the general guidance of the Chief Concierge and Guest Services Manager, assist in ensuring information to guests and visitors regarding the hotel and its facilities and the surrounding area with its restaurants and attractions.
+  
+  
+How your day looks like?
+  
+  
+Answer questions regarding and/or making arrangements for dining, entertainment, sports events, recreation, tours, health and beauty services, child care, transportation, shopping, floral services, religious worships, and other services
+  
+  
+Keep accurate records of all arrangements made
+  
+  
+Answer all questions concerning directions to hotel facilities, meeting rooms, or events within the hotel
+  
+  
+Maintain current information and materials regarding the hotel facilities and services, and local restaurants and attractions
+  
+  
+Responsible for all guest packages and incoming guest deliveries
+  
+  
+Process and notify guests and receipt of facsimiles, mail, messages, and packages
+  
+  
+Assist guests in sending mail, messages, and/or packages
+  
+  
+Maintain a thorough knowledge of the city and all its attractions
+  
+  
+How do I deliver this?
+  
+  
+Tell it like it is
+  
+  
+
+* Authentic, honest, you mean it, sincere, true.
+
+Have fun and make friends
+  
+  
+
+* fun, energetic, whimsical, upbeat, “wink"", casual.
+
+I've got your back
+  
+  
+
+* Accountable, responsible, makes up for own promises, knows how to take ownership, follows - thru, dependable.
+
+Play to win
+  
+  
+
+* Original, cutting edge, new, ""outside the box”; open to new possibilities, different.
+
+Right here, right now
+  
+  
+
+* Attentive, detail-oriented, always focused, always in the moment, precise, owns the guest.
+
+Mondrian is a way of travel. A luxury lifestyle hotel, a global destination for locals or travelers. Mondrian is always at the heart of the most exciting cultural scenes in the world.
+  
+  
+Mondrian Singapore Duxton is a luxury lifestyle hotel built in the heart of the city’s prominent Duxton Hill neighborhood featuring 302 guestrooms, a lower three-story building in a contemporary and luxury loft suite. Historic architecture takes on the famous Singapore 'shophouse' building typology on a modern spin, with a terracotta roof, and colonial-style window shutters, at the rear, connected by a garden, will be the main tower containing a mix of guest rooms, a speakeasy bar, and rooftop pool. The location is flawless with a bevy of signature restaurants, stylish bars, and local street food vendors all within walking distance.x
+  
+  
+Ennismore and Accor’s joint venture to create the world’s fastest-growing lifestyle and entertainment hospitality company, with a global collective of entrepreneurial and founder-built brands with creativity & purpose at their heart.
+  
+  
+For more information visit
+  
+  
+www.mondrianhotels.com
+  
+  
+www.ennismore.com",,https://sg.indeed.com/cmp/Craig-Road-Property-Holdings-Pte.-Ltd.,,,,,,,,,,,,,IT service manager,2026-12-28 03:41
